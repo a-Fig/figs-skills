@@ -1,9 +1,9 @@
 ---
-name: reader-first-writing
+name: writing-for-humans-101
 description: A way of writing for humans, who will not read every word. It covers what to say, how much, in what words, and where and when the words appear on the page. Use it whenever you write or revise anything a person reads, such as explainers, scrollytelling, landing pages, docs, READMEs, captions, labels or UI text, and above all when words sit beside a drawing or animation. Use it even if the user only asks for "copy", "text", "a page" or "an explainer". Don't use it for writing that only models read (prompts, subagent briefs, skills); the skill says how that differs. Your first draft is usually too long, too clipped and written for yourself; this skill closes that gap.
 ---
 
-# Reader-first writing
+# Writing for humans 101
 
 ## The idea
 
