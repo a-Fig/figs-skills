@@ -1,13 +1,13 @@
 ---
 name: reader-first-writing
-description: A way of writing for people who will not read every word. It covers what to say, how much, in what words, and where and when the words appear on the page. Use it whenever you write or revise anything a human reads, such as explainers, scrollytelling, landing pages, docs, READMEs, captions, labels or UI text, and above all when words sit beside a drawing or animation. Use it even if the user only asks for "copy", "text", "a page" or "an explainer". Your first draft is usually too long, too clipped and written for yourself; this skill closes that gap.
+description: A way of writing for humans, who will not read every word. It covers what to say, how much, in what words, and where and when the words appear on the page. Use it whenever you write or revise anything a person reads, such as explainers, scrollytelling, landing pages, docs, READMEs, captions, labels or UI text, and above all when words sit beside a drawing or animation. Use it even if the user only asks for "copy", "text", "a page" or "an explainer". Don't use it for writing that only models read (prompts, subagent briefs, skills); the skill says how that differs. Your first draft is usually too long, too clipped and written for yourself; this skill closes that gap.
 ---
 
 # Reader-first writing
 
 ## The idea
 
-A reader pays for every word with attention, and they have little of it. They skim, glance, and decide in a few
+This is about human readers. A person pays for every word with attention, and they have little of it. They skim, glance, and decide in a few
 seconds whether to keep going. Writing for them is choosing which few things they will read, when they will read
 them, and how they will meet them on the page. Everything else is a cost you hand them.
 
@@ -31,6 +31,18 @@ A few things follow from that:
   read. A paragraph looks like work. One line looks like a thought.
 - **Your first draft is not the piece.** Expect the distance to the good version to be large, and expect to find
   it by looking at the result the way a reader will.
+
+### Not every reader is human
+
+Some writing is read by models: prompts, briefs for subagents, skills like this one, CLAUDE.md files. A model
+reads every word, doesn't get tired, and can't ask what you meant. It needs things a person would find tiresome:
+the reasons behind a rule, the edge cases, the context you left out, and examples. That's why this skill explains
+itself at a length you would never put on a page for people.
+
+So decide who the reader is before you write. For people, cut until only what they will read is left. For a
+model, put in everything it needs to act well, and cut only what is noise. When one piece of writing serves both,
+like a README that an agent will also follow, write the top for the person and put what the agent needs below
+it, or link to it.
 
 ## A story: the daemon page
 
