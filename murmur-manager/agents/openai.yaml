@@ -1,0 +1,5 @@
+interface:
+  display_name: "Murmur manager"
+  short_description: "Run a team of coding agents on Murmur as the user's COO"
+policy:
+  allow_implicit_invocation: false
