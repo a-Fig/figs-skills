@@ -17,7 +17,7 @@ Detailed, interactive isometric drawings that explain a technical idea as a real
 
 **Where it fits.** Explainer pages, docs, blog posts and READMEs, landing-page sections that explain how a product works, feature bento grids, and "how it's built" pages. Pairs with [exploded view on scroll](exploded-view.md) when the parts should come apart as you scroll.
 
-**Using it.** It's the **Anatomy** skill, by wheresryan22: free, MIT-licensed, for Claude Code, Codex, OpenCode and Antigravity ([repo](https://github.com/wheresryan22/anatomy), [gallery](https://skills.wheresryan22.sh/anatomy)). It's already in the user's own skills repo at [`../anatomy`](../../anatomy/SKILL.md), with local tweaks. The reel's tip: start from one of the examples there (raptor engine, desk computer, arcade cabinet, dial indicator, ripple tank) and ask for what you want in that style. On this laptop it isn't installed as a live skill yet; link it in like this one when it's needed.
+**Using it.** It's the **Anatomy** skill, by wheresryan22: free, MIT-licensed, for Claude Code, Codex, OpenCode and Antigravity ([repo](https://github.com/wheresryan22/anatomy)). It's already in the user's own skills repo at [`../anatomy`](../../anatomy/SKILL.md), with local tweaks. The reel's tip: start from one of the examples there (raptor engine, desk computer, arcade cabinet, dial indicator, ripple tank) and ask for what you want in that style. On this laptop it isn't installed as a live skill yet; link it in like this one when it's needed.
 
 ## Seen
 
