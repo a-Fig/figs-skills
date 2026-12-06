@@ -1,0 +1,60 @@
+# Index
+
+Every idea in one line, grouped by what it's for. Frames and details are in each note.
+
+## Navigation
+
+- [Morphing image menu](ideas/morphing-image-menu.md): The menu button morphs into a panel of links with photos, and every click morphs it again with new photos.
+- [Top bar grows into the menu](ideas/top-bar-morph.md): The header bar itself grows down into the menu with a small bounce.
+- [Layered color drawer](ideas/layered-color-drawer.md): The menu drops from the top in several layers of color, one after another, before the links land.
+- [Drawer that pushes the site aside](ideas/push-aside-drawer.md): The menu slides in from the right and pushes the whole website over, as if it had been underneath all along.
+- [Bottom bar morphs up](ideas/bottom-bar-morph.md): The nav lives as a small bar at the bottom of the screen and grows up into the menu.
+- [Serif side drawer](ideas/serif-side-drawer.md): A drawer grows out of the menu button; the links are set in a serif, and that alone makes it elegant.
+- [Diagonal full-screen menu](ideas/diagonal-fullscreen-menu.md): The whole website slides away diagonally and the menu comes in on the same diagonal.
+- [Pill that stretches into the menu](ideas/pill-stretch-menu.md): A tiny pill at the top center stretches into a tall menu card when opened.
+- [Page-drop navigation](ideas/page-drop-nav.md): The current page drops down and the other pages appear above it as tall panels you can pick from.
+- [Push-down drawer](ideas/push-down-drawer.md): The whole website slides down and the links are revealed underneath it.
+
+## Hero and intro
+
+- [Small frame grows into the hero](ideas/frame-grows-into-hero.md): After a short logo animation, a small frame in the middle of a dark screen grows into the full hero.
+- [Hero that shrinks as you scroll](ideas/shrinking-hero.md): A classic full-bleed hero that shrinks into a rounded card as you start scrolling.
+- [Logo, swipe, fade](ideas/swipe-fade-hero.md): A quick logo animation, a little swipe, and the hero fades in. Super simple.
+- [Loader slides up to giant type](ideas/loader-to-giant-type.md): The logo fills up as a progress bar, the loader slides away, and you land on type so big it runs off the page.
+- [Video inside an abstract shape](ideas/video-in-abstract-shape.md): A plain layout, but the video plays inside a soft abstract shape instead of a rectangle.
+- [Logo letters assemble, then lift](ideas/logo-assemble-reveal.md): The logo's letters slide into place in slices, then the whole logo moves up to reveal the site under it.
+- [Circular hero reveal](ideas/circular-hero-reveal.md): A quick circular iris reveal, a subtle text animation and a great font. That's the whole trick.
+- [Camera pull-back reveal](ideas/pull-back-reveal.md): It opens on a close-up (a glowing sun), then the camera pulls back to show it's sitting inside a whole scene.
+
+## Scroll and storytelling
+
+- [Scroll-driven comic](ideas/scroll-drawn-comic.md): Scrolling draws a graphic novel panel by panel, so the site reads like a story.
+- [Fly through the page in 3D](ideas/3d-page-flythrough.md): The whole page is laid out as a 3D runway; scrolling flies you along it, section by colored section.
+- [Hyperspace tunnel](ideas/hyperspace-tunnel.md): The homepage is a neon tunnel; scrolling flies you through it and the copy appears inside.
+- [Isometric block flyover](ideas/isometric-block-flyover.md): The camera flies over a field of isometric 3D blocks that slide and reshape as you scroll.
+- [Walk-in showroom](ideas/walk-in-showroom.md): The hero text dissolves into a 3D warehouse, and the camera flies up to work hung on the wall.
+- [Exploded view on scroll](ideas/exploded-view.md): The product turns and comes apart layer by layer as you scroll, then reassembles.
+- [Product flips between sections](ideas/product-flip.md): A 3D product (a soda can) flips and turns on its own as you move between sections.
+
+## Cursor and pointer
+
+- [Cursor X-ray reveal](ideas/cursor-xray-reveal.md): The cursor is a lens onto a second layer: move it over Lando Norris's face and it leaves his racing helmet behind, in a liquid trail.
+- [Liquid gradient you stir](ideas/liquid-gradient-cursor.md): A full-page liquid gradient that your mouse stirs like paint.
+- [Shapes you can knock around](ideas/physics-shapes.md): A pile of 3D shapes under the headline; the cursor and clicks knock them around.
+- [Many cursors building the page](ideas/many-cursors-building.md): Dozens of tiny labelled cursors fly around the hero, type the headline and build the UI: you watch the agents work.
+- [Object made of particles](ideas/particle-object.md): Up to 30,000 particles form an object (a rocket) that scatters as your cursor passes through.
+- [Point-cloud portrait](ideas/point-cloud-portrait.md): Thousands of dots form a portrait, then scatter and re-form into new shapes as you scroll.
+
+## 3D worlds and galleries
+
+- [A world you drive around](ideas/drivable-world.md): The portfolio is a small 3D world, and you drive a toy car around it to find the projects.
+- [Curved drag gallery](ideas/curved-drag-gallery.md): Projects hang on the inside of a curved wall that you drag to spin around you.
+- [Photo spiral](ideas/photo-spiral.md): Photos wrap around a giant 3D spiral, and scrolling swings each one into view.
+
+## Collage and texture
+
+- [Paper cut-out collage](ideas/paper-cutout-collage.md): A cut-out photo of the person with 3D objects (mics, YouTube logos) bursting out of their head, like a paper collage.
+
+## Forms and copy
+
+- [Fill-in-the-blank form](ideas/fill-in-the-blank-form.md): An inquiry form written as one sentence with blanks, like an English-class worksheet: "My name is __ and I'd like to talk about a [Range Rover Classic] that is [restored and modified]."

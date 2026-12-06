@@ -1,0 +1,10 @@
+# Taste
+
+What we've learned about the user's eye, from what they send and how they react to it. Each note says what it's based on, so a later session can tell a pattern from a single data point. Rewrite notes as evidence grows; delete ones that turn out wrong.
+
+## 2026-12-06, first batch (5 Instagram reels)
+
+- Four of the five were lists titled "...that don't feel like AI slop". The user is actively looking for ways out of the generic AI-built look: the centered hero with headline, subtext, two buttons and a logo row; the burger menu that opens a plain list. Treat those defaults as the thing to beat.
+- Most of what they sent is motion and space rather than static layout: menus that morph from the button, pages that slide aside to reveal what's under them, heroes that grow, shrink or pull back. Things move as if physically connected.
+- The fifth was different in kind: a form redesigned by crossing two unrelated objects (a school fill-in-the-blank sheet and a car inquiry form). That points at liking a concept, not just an effect.
+- No reactions to individual items yet. When the user says which ones they love or dislike, record it here.

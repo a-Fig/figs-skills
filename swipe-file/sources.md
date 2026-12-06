@@ -1,0 +1,65 @@
+# Sources
+
+Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
+
+## https://www.instagram.com/reel/DgnR4v4IO-t/
+
+@pierredelcourr (Pierre), "10 website effects that don't feel like AI slop" (video inspo @niki.aroca), posted 2026-12-06. Shared 2026-12-06.
+
+- [Fly through the page in 3D](ideas/3d-page-flythrough.md)
+- [Hyperspace tunnel](ideas/hyperspace-tunnel.md)
+- [Exploded view on scroll](ideas/exploded-view.md)
+- [Product flips between sections](ideas/product-flip.md)
+- [Cursor X-ray reveal](ideas/cursor-xray-reveal.md)
+- [Shapes you can knock around](ideas/physics-shapes.md)
+- [Many cursors building the page](ideas/many-cursors-building.md)
+- [Object made of particles](ideas/particle-object.md)
+- [Photo spiral](ideas/photo-spiral.md)
+
+## https://www.instagram.com/reel/Dgk-d4uy6QU/
+
+@millee.md (Michael Quoc Ly), "10 breathtaking sites that don't feel like AI slop", posted 2026-12-05. Shared 2026-12-06.
+
+- [Camera pull-back reveal](ideas/pull-back-reveal.md)
+- [Scroll-driven comic](ideas/scroll-drawn-comic.md)
+- [Isometric block flyover](ideas/isometric-block-flyover.md)
+- [Walk-in showroom](ideas/walk-in-showroom.md)
+- [Cursor X-ray reveal](ideas/cursor-xray-reveal.md)
+- [Liquid gradient you stir](ideas/liquid-gradient-cursor.md)
+- [Point-cloud portrait](ideas/point-cloud-portrait.md)
+- [A world you drive around](ideas/drivable-world.md)
+- [Curved drag gallery](ideas/curved-drag-gallery.md)
+- [Paper cut-out collage](ideas/paper-cutout-collage.md)
+
+## https://www.instagram.com/reel/DggLclwKmJR/
+
+@kopp (Kopp, web designer), "7 hero sections that don't feel like AI slop", posted 2026-12-03. Shared 2026-12-06.
+
+- [Small frame grows into the hero](ideas/frame-grows-into-hero.md)
+- [Hero that shrinks as you scroll](ideas/shrinking-hero.md)
+- [Logo, swipe, fade](ideas/swipe-fade-hero.md)
+- [Loader slides up to giant type](ideas/loader-to-giant-type.md)
+- [Video inside an abstract shape](ideas/video-in-abstract-shape.md)
+- [Logo letters assemble, then lift](ideas/logo-assemble-reveal.md)
+- [Circular hero reveal](ideas/circular-hero-reveal.md)
+
+## https://www.instagram.com/reel/DgbTe9aIbU8/
+
+@kopp (Kopp, web designer), "10 navigations that don't feel like AI slop", posted 2026-12-02. Shared 2026-12-06.
+
+- [Morphing image menu](ideas/morphing-image-menu.md)
+- [Top bar grows into the menu](ideas/top-bar-morph.md)
+- [Layered color drawer](ideas/layered-color-drawer.md)
+- [Drawer that pushes the site aside](ideas/push-aside-drawer.md)
+- [Bottom bar morphs up](ideas/bottom-bar-morph.md)
+- [Serif side drawer](ideas/serif-side-drawer.md)
+- [Diagonal full-screen menu](ideas/diagonal-fullscreen-menu.md)
+- [Pill that stretches into the menu](ideas/pill-stretch-menu.md)
+- [Page-drop navigation](ideas/page-drop-nav.md)
+- [Push-down drawer](ideas/push-down-drawer.md)
+
+## https://www.instagram.com/reel/DgIqjzUu3dX/
+
+@ellydoesdesign (Elly), "Dear Founders" ep. 1, a redesign concept for @overlandprojects, posted 2026-11-24. Shared 2026-12-06.
+
+- [Fill-in-the-blank form](ideas/fill-in-the-blank-form.md)

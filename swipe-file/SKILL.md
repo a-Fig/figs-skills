@@ -2,7 +2,8 @@
 name: swipe-file
 description: >
   The user's swipe file: a growing git library of UI and design ideas they've spotted in the
-  wild (Instagram reels, YouTube, websites, friends' work), kept at ~/swipe-file. Use it in two
+  wild (Instagram reels, YouTube, websites, friends' work), kept in this skill's own folder.
+  Use it in two
   directions. When the user shares something they liked (a link, a reel, a screenshot, a
   description of something they saw) or says "save this", "add this to the swipe file" or
   "remember this design", take it in and file the ideas. When you're about to design,
@@ -20,9 +21,12 @@ the centered hero with a headline, a line of text, two buttons and a logo row; t
 that opens a plain list. This library is the counterweight. It's a record of specific,
 surprising things real people chose to make, which the user liked enough to send you.
 
-It lives at `~/swipe-file`, a clone of the private repo `a-Fig/swipe-file`. Clone it if it's
-missing, pull before you read, and commit and push when you add to it, so every machine and
-session sees the same library.
+The library is this skill's own folder, which lives in the `a-Fig/figs-skills` repo. On the
+user's machines, the installed skill is a link to a clone of that repo (on this laptop,
+`~/figs-skills`, linked from each Claude config's `skills/` folder), so what you add here is
+what the next session reads. Pull before you read, and commit and push when you add, so
+every machine sees the same library. Keep that clone on `main`: it's the live copy of all
+the user's skills, so do other branch work in a worktree.
 
 ## What's in it
 
