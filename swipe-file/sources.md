@@ -2,6 +2,12 @@
 
 Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
 
+## https://www.instagram.com/reel/De2OoUexGU_/
+
+@quanhoang.ux (Quan Hoang), "As I promised, the ascii-reveal new version is published", posted 2026-10-23. Shared 2026-12-06.
+
+- [Content that decodes in through ASCII](ideas/ascii-decode-loading.md)
+
 ## https://www.instagram.com/reel/DfIaULMIRC-/
 
 @niki.aroca (Niki Aroca), "You don't need more colors. You just need one that stands out.", posted 2026-10-30. Shared 2026-12-06.

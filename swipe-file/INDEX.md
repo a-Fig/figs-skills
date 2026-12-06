@@ -70,6 +70,10 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 - [Two quiet colors, one loud accent](ideas/complementary-accent.md): Two base colors that belong together, plus one loud accent (ideally from across the color wheel) on the hero subject and main button only. Nine before/afters with hex codes, from three reels.
 - [Grainy moving gradient](ideas/grainy-shader-gradient.md): A slow, film-grained gradient background designed in an editor and pasted in as code.
 
+## Loading and states
+
+- [Content that decodes in through ASCII](ideas/ascii-decode-loading.md): Skeletons drawn in ASCII that decode into the real cards, text and images in one wave. Free React library.
+
 ## Forms and copy
 
 - [Fill-in-the-blank form](ideas/fill-in-the-blank-form.md): An inquiry form written as one sentence with blanks, like an English-class worksheet: "My name is __ and I'd like to talk about a [Range Rover Classic] that is [restored and modified]."
