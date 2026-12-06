@@ -26,6 +26,11 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 - [Circular hero reveal](ideas/circular-hero-reveal.md): A quick circular iris reveal, a subtle text animation and a great font. That's the whole trick.
 - [Camera pull-back reveal](ideas/pull-back-reveal.md): It opens on a close-up (a glowing sun), then the camera pulls back to show it's sitting inside a whole scene.
 - [Liquid chrome logo](ideas/liquid-chrome-logo.md): Any flat logo turned into liquid metal, rippling chrome with rainbow fringes. Free, from Paper.
+- [Draw to enter](ideas/draw-to-enter.md): No enter button: draw a zero like wiping a foggy window, close the loop and the site opens.
+- [Split wordmark hero](ideas/split-wordmark-hero.md): The name split into two corners ("CASA" top left, "MOMO" bottom right) with the film filling the empty middle.
+- [Inflatable logo](ideas/inflatable-logo.md): A small "X2" logo inflates like a balloon until it fills the screen and you can see the fabric creases.
+- [Day-to-night hero](ideas/day-to-night-hero.md): One click turns the same villa photo to dusk and the windows light up.
+- [Floating product gallery](ideas/floating-product-gallery.md): Tiny rendered objects drift around one short headline, with the middle left empty.
 
 ## Scroll and storytelling
 
@@ -36,6 +41,7 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 - [Walk-in showroom](ideas/walk-in-showroom.md): The hero text dissolves into a 3D warehouse, and the camera flies up to work hung on the wall.
 - [Exploded view on scroll](ideas/exploded-view.md): The product turns and comes apart layer by layer as you scroll, then reassembles.
 - [Product flips between sections](ideas/product-flip.md): A 3D product (a soda can) flips and turns on its own as you move between sections.
+- [Scroll into a sketch](ideas/scroll-into-a-sketch.md): An architect's desk seen across the room; scrolling moves over her shoulder onto the floor plan.
 
 ## Cursor and pointer
 
@@ -61,6 +67,12 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 - [Paper cut-out collage](ideas/paper-cutout-collage.md): A cut-out photo of the person with 3D objects (mics, YouTube logos) bursting out of their head, like a paper collage.
 - [Shader effects on real HTML](ideas/shaders-on-real-html.md): Real buttons and cards that shatter like glass, burn, or render as ASCII or dithered pixels.
 - [20 animated styles to ask for by name](ideas/animation-style-vocabulary.md): A vocabulary of twenty named styles (liquid morph, ASCII, risograph, metaballs...), each with a demo, to try on one element before choosing.
+- [Labelled photo collage](ideas/labeled-photo-collage.md): Tiny captions on overlapping photos, like a designer's research board, around a black title block.
+
+## Graphic design and posters
+
+- [Name the flaw, make one specific fix](ideas/critique-then-fix-posters.md): Say what's wrong with a graphic in a few words, then make one concrete fix drawn from the subject (hair as a tennis ball, nails matching the backdrop). Twelve before/afters.
+- [Seven poster styles to ask for by name](ideas/graphic-design-style-vocabulary.md): Swiss, Bauhaus, minimalism, brutalism, mid-century, 70s retro and experimental type, each shown as three posters, with what defines each.
 
 ## Typography and layout
 
@@ -68,7 +80,7 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 
 ## Color
 
-- [Two quiet colors, one loud accent](ideas/complementary-accent.md): Two base colors that belong together, plus one loud accent (ideally from across the color wheel) on the hero subject and main button only. Nine before/afters with hex codes, from three reels.
+- [Two quiet colors, one loud accent](ideas/complementary-accent.md): Two base colors that belong together, plus one loud accent (ideally from across the color wheel) on the hero subject and main button only. 21 before/afters with hex codes from seven reels, plus a squint test.
 - [Grainy moving gradient](ideas/grainy-shader-gradient.md): A slow, film-grained gradient background designed in an editor and pasted in as code.
 
 ## Loading and states

@@ -2,6 +2,67 @@
 
 Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
 
+## https://www.instagram.com/reel/DgkeXDjoEe9/
+
+@niki.aroca (Niki Aroca), "Try these on your next hero section. Comment "HERO" and I'll send you all 7 of these.", posted 2026-12-05. Shared 2026-12-06.
+
+- [Draw to enter](ideas/draw-to-enter.md)
+- [Split wordmark hero](ideas/split-wordmark-hero.md)
+- [Inflatable logo](ideas/inflatable-logo.md)
+- [Scroll into a sketch](ideas/scroll-into-a-sketch.md)
+- [Day-to-night hero](ideas/day-to-night-hero.md)
+- [Labelled photo collage](ideas/labeled-photo-collage.md)
+- [Floating product gallery](ideas/floating-product-gallery.md)
+
+
+## https://www.instagram.com/reel/DgiO1JjIq0R/
+
+@niki.aroca (Niki Aroca), "What do you think of pantones color of the year?", posted 2026-12-04. Shared 2026-12-06.
+
+- [Two quiet colors, one loud accent](ideas/complementary-accent.md)
+
+
+## https://www.instagram.com/reel/DgS1_oaIKud/
+
+@niki.aroca (Niki Aroca), "comment BIZ if you want to join my live design workshop", posted 2026-11-28. Shared 2026-12-06.
+
+- [Name the flaw, make one specific fix](ideas/critique-then-fix-posters.md)
+
+
+## https://www.instagram.com/reel/DgSwV6cI55u/
+
+@niki.aroca (Niki Aroca), "Comment DESIGN and I'll send you all the prompts to do this", posted 2026-11-28. Shared 2026-12-06.
+
+- [Name the flaw, make one specific fix](ideas/critique-then-fix-posters.md)
+
+
+## https://www.instagram.com/reel/DgGIARQI_mT/
+
+@niki.aroca (Niki Aroca), "Comment STYLE and I'll send you all the prompts I used to generate these images.", posted 2026-11-23. Shared 2026-12-06.
+
+- [Seven poster styles to ask for by name](ideas/graphic-design-style-vocabulary.md)
+
+
+## https://www.instagram.com/reel/DgATmv3IwnW/
+
+@niki.aroca (Niki Aroca), "Which one is your favourite? Comment COLOR and I'll send you the full workflow to make these.", posted 2026-11-21. Shared 2026-12-06.
+
+- [Two quiet colors, one loud accent](ideas/complementary-accent.md)
+
+
+## https://www.instagram.com/reel/DfQKpXNoQwW/
+
+@niki.aroca (Niki Aroca), "Use two quiet colors and let the loud color do the work", posted 2026-11-02. Shared 2026-12-06.
+
+- [Two quiet colors, one loud accent](ideas/complementary-accent.md)
+
+
+## https://www.instagram.com/reel/DfKxflroHj3/
+
+@niki.aroca (Niki Aroca), "The first two colors set the mood. The accent gives it personality.", posted 2026-10-31. Shared 2026-12-06.
+
+- [Two quiet colors, one loud accent](ideas/complementary-accent.md)
+
 ## https://www.instagram.com/reel/DebfVQahw30/
 
 @ox8erlin (Berlin), "Just comment 'anatomy' and I'll send it over", posted 2026-10-13. Shared 2026-12-06.

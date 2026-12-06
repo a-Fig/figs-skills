@@ -18,3 +18,9 @@ What we've learned about the user's eye, from what they send and how they react 
 - The user asked for a Color section in the index, along with a reel about adding one complementary accent to a two-color palette. Color is something they want to think about deliberately, not leave to defaults. This is the first color note, so there's no pattern yet in which palettes they like.
 - Third reel from the same creator (@charles.unemployed), part 1 of his GitHub-libraries series. The user keeps coming back to his "unslop" lists, so his other parts and posts are likely worth a look when we need more.
 - 2026-12-06: a second and then a third reel on the same color rule (two quiet colors, one loud accent). Three sends on one idea in a row: the user is drawn to simple color rules that give a page a clear focal point. When designing with them, a page's palette probably deserves its own step.
+
+## 2026-12-06, a batch of eight from Niki Aroca
+
+- Niki Aroca is now the creator the user sends most (eleven reels), across color, heroes and posters. Their other posts are the first place to look for more.
+- The accent-color rule now has seven reels behind it. It's the strongest signal in this file: treat a page's palette as a deliberate step, with one loud color on the thing that matters.
+- New this batch: graphic design beyond the web (posters, ads, product imagery), and a way of working (name the flaw, make one specific fix) rather than a look. The user is interested in how to iterate on a visual, not only in finished examples.
