@@ -67,7 +67,7 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 
 ## Color
 
-- [One accent from across the color wheel](ideas/complementary-accent.md): Two base colors that belong together, plus one complementary accent on the hero subject and the main button only. Ghostly to glowing.
+- [Two quiet colors, one loud accent](ideas/complementary-accent.md): Two base colors that belong together, plus one loud accent (ideally from across the color wheel) on the hero subject and main button only. Six before/afters with hex codes.
 - [Grainy moving gradient](ideas/grainy-shader-gradient.md): A slow, film-grained gradient background designed in an editor and pasted in as code.
 
 ## Forms and copy

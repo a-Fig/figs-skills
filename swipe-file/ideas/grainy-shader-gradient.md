@@ -15,7 +15,7 @@ A slowly moving, film-grained gradient as a full-page background, designed in a 
 
 **Why it works.** Grain and slow movement make a gradient feel like a photographed material rather than a CSS default; the flat two-stop gradient is one of the strongest AI-slop tells. One color mood carries the whole hero, leaving the type to do the talking.
 
-**Where it fits.** Hero and section backgrounds, launch pages, music and event sites, splash screens. A calm cousin of the [liquid gradient you stir](liquid-gradient-cursor.md). Pick the colors deliberately: the [one accent from across the color wheel](complementary-accent.md) rule works here too.
+**Where it fits.** Hero and section backgrounds, launch pages, music and event sites, splash screens. A calm cousin of the [liquid gradient you stir](liquid-gradient-cursor.md). Pick the colors deliberately: the [two quiet colors, one loud accent](complementary-accent.md) rule works here too.
 
 **Building it.** [ShaderGradient](https://shadergradient.co) ([repo](https://github.com/ruucm/shadergradient)): design in its editor, then copy the code into a React project or Framer, or hand the settings to an agent. [Paper Shaders](https://shaders.paper.design) has similar mesh and grain gradients.
 

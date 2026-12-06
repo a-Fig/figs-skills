@@ -2,6 +2,12 @@
 
 Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
 
+## https://www.instagram.com/reel/DfS3uI5oK6d/
+
+@niki.aroca (Niki Aroca), "Quick tip: always use 2 soft colors and one loud color to make your website stand out", posted 2026-11-03. Shared 2026-12-06.
+
+- [Two quiet colors, one loud accent](ideas/complementary-accent.md) (a second sighting, merged into the existing note)
+
 ## https://www.instagram.com/reel/Df7mTtgxcId/
 
 @charles.unemployed (Charles Liu), "10/10 niche GH libraries to unslop your AI designs (part 1)", posted 2026-11-19. Shared 2026-12-06.
@@ -16,7 +22,7 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 @charles.unemployed (Charles Liu), "the aquarium one actually glows", posted 2026-11-23. Shared 2026-12-06.
 
-- [One accent from across the color wheel](ideas/complementary-accent.md)
+- [Two quiet colors, one loud accent](ideas/complementary-accent.md)
 
 ## steal-great-ui skill
 
