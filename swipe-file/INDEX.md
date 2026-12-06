@@ -60,6 +60,7 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 
 - [Paper cut-out collage](ideas/paper-cutout-collage.md): A cut-out photo of the person with 3D objects (mics, YouTube logos) bursting out of their head, like a paper collage.
 - [Shader effects on real HTML](ideas/shaders-on-real-html.md): Real buttons and cards that shatter like glass, burn, or render as ASCII or dithered pixels.
+- [20 animated styles to ask for by name](ideas/animation-style-vocabulary.md): A vocabulary of twenty named styles (liquid morph, ASCII, risograph, metaballs...), each with a demo, to try on one element before choosing.
 
 ## Typography and layout
 

@@ -2,6 +2,12 @@
 
 Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
 
+## https://www.instagram.com/reel/Dei6J0AvlXw/
+
+@buildwithbyron (Byron), "Plenty of animation styles you can get Claude to do for you", posted 2026-10-16. Shared 2026-12-06.
+
+- [20 animated styles to ask for by name](ideas/animation-style-vocabulary.md) (one note for all twenty, since each is a named style rather than a full idea)
+
 ## https://www.instagram.com/reel/De2OoUexGU_/
 
 @quanhoang.ux (Quan Hoang), "As I promised, the ascii-reveal new version is published", posted 2026-10-23. Shared 2026-12-06.
