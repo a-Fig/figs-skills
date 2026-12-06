@@ -24,3 +24,12 @@ What we've learned about the user's eye, from what they send and how they react 
 - Niki Aroca is now the creator the user sends most (eleven reels), across color, heroes and posters. Their other posts are the first place to look for more.
 - The accent-color rule now has seven reels behind it. It's the strongest signal in this file: treat a page's palette as a deliberate step, with one loud color on the thing that matters.
 - New this batch: graphic design beyond the web (posters, ads, product imagery), and a way of working (name the flaw, make one specific fix) rather than a look. The user is interested in how to iterate on a visual, not only in finished examples.
+
+## 2026-12-06, first reactions: the afig.dev redesign lab
+
+Fourteen mockups were built from the three "don't feel like AI slop" reels (in `afig-portfolio`, branch `redesign/site-reskin`, folder `redesign-lab/`). The user starred six, and said Claude's own ranking showed "bad taste". This is the first direct evidence of what they like, so weigh it above the inferences higher up.
+
+- Starred: [logo letters assemble](ideas/logo-assemble-reveal.md) (02), [exploded view](ideas/exploded-view.md) (10), [many cursors building](ideas/many-cursors-building.md) (01), [circular reveal](ideas/circular-hero-reveal.md) with [shrinking hero](ideas/shrinking-hero.md) (03), [physics shapes](ideas/physics-shapes.md) (13), and the [photo spiral](ideas/photo-spiral.md) / [curved drag gallery](ideas/curved-drag-gallery.md) helix (08).
+- Not starred: giant type, liquid gradient, point cloud, X-ray cursor, 3D runway fly-through, hyperspace tunnel, scroll comic, and a side-scrolling running world.
+- Claude had marked the physics figs and the project helix as the worst ("distracting", "hides the projects") and the comic, the running world and the X-ray lens as the best. The user starred the first two and none of the last three. Don't talk the user out of playful, tactile 3D on usability grounds, and don't assume a clever concept or an illustrated story beats a strong visual move.
+- Claude's reading, not the user's words: four of the six are polished, cinematic or product-like presentation (wordmark intro, iris onto a dark scene, exploded phone, agents building the page), and two are 3D objects you can grab. The hand-drawn, cartoon and data-toy directions got nothing.
