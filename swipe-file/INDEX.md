@@ -58,6 +58,10 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 
 - [Paper cut-out collage](ideas/paper-cutout-collage.md): A cut-out photo of the person with 3D objects (mics, YouTube logos) bursting out of their head, like a paper collage.
 
+## Color
+
+- [One accent from across the color wheel](ideas/complementary-accent.md): Two base colors that belong together, plus one complementary accent on the hero subject and the main button only. Ghostly to glowing.
+
 ## Forms and copy
 
 - [Fill-in-the-blank form](ideas/fill-in-the-blank-form.md): An inquiry form written as one sentence with blanks, like an English-class worksheet: "My name is __ and I'd like to talk about a [Range Rover Classic] that is [restored and modified]."

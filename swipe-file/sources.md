@@ -2,6 +2,12 @@
 
 Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
 
+## https://www.instagram.com/reel/DgF9JR-RDdB/
+
+@charles.unemployed (Charles Liu), "the aquarium one actually glows", posted 2026-11-23. Shared 2026-12-06.
+
+- [One accent from across the color wheel](ideas/complementary-accent.md)
+
 ## steal-great-ui skill
 
 Its references (Astryx, Mobbin, Refero, Page Flows) were copied in on request, 2026-12-06. That skill still has them too.

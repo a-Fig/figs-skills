@@ -12,3 +12,7 @@ What we've learned about the user's eye, from what they send and how they react 
 ## 2026-12-06, sixth link (a reel of GitHub libraries)
 
 - Another "unslop your AI designs" list, but of tools rather than finished sites: a liquid chrome logo, live clouds over real 3D maps, a WebGPU library for agents, a fluid simulation, React Three Fiber. The user cares about what agents can actually build with, not only what looks good, so a tool that makes an idea reachable is worth filing.
+
+## 2026-12-06, a color reel, and a request for a Color section
+
+- The user asked for a Color section in the index, along with a reel about adding one complementary accent to a two-color palette. Color is something they want to think about deliberately, not leave to defaults. This is the first color note, so there's no pattern yet in which palettes they like.
