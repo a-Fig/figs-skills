@@ -25,6 +25,7 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 - [Logo letters assemble, then lift](ideas/logo-assemble-reveal.md): The logo's letters slide into place in slices, then the whole logo moves up to reveal the site under it.
 - [Circular hero reveal](ideas/circular-hero-reveal.md): A quick circular iris reveal, a subtle text animation and a great font. That's the whole trick.
 - [Camera pull-back reveal](ideas/pull-back-reveal.md): It opens on a close-up (a glowing sun), then the camera pulls back to show it's sitting inside a whole scene.
+- [Liquid chrome logo](ideas/liquid-chrome-logo.md): Any flat logo turned into liquid metal, rippling chrome with rainbow fringes. Free, from Paper.
 
 ## Scroll and storytelling
 
@@ -44,12 +45,14 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 - [Many cursors building the page](ideas/many-cursors-building.md): Dozens of tiny labelled cursors fly around the hero, type the headline and build the UI: you watch the agents work.
 - [Object made of particles](ideas/particle-object.md): Up to 30,000 particles form an object (a rocket) that scatters as your cursor passes through.
 - [Point-cloud portrait](ideas/point-cloud-portrait.md): Thousands of dots form a portrait, then scatter and re-form into new shapes as you scroll.
+- [Neon fluid that follows the cursor](ideas/fluid-cursor.md): Moving the mouse pours glowing, smoke-like fluid that swirls and fades.
 
 ## 3D worlds and galleries
 
 - [A world you drive around](ideas/drivable-world.md): The portfolio is a small 3D world, and you drive a toy car around it to find the projects.
 - [Curved drag gallery](ideas/curved-drag-gallery.md): Projects hang on the inside of a curved wall that you drag to spin around you.
 - [Photo spiral](ideas/photo-spiral.md): Photos wrap around a giant 3D spiral, and scrolling swings each one into view.
+- [Live clouds over a real place](ideas/live-clouds-over-real-places.md): Volumetric clouds rendered live over photoreal 3D maps of real places (Fuji, Tokyo, London).
 
 ## Collage and texture
 
@@ -58,3 +61,8 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 ## Forms and copy
 
 - [Fill-in-the-blank form](ideas/fill-in-the-blank-form.md): An inquiry form written as one sentence with blanks, like an English-class worksheet: "My name is __ and I'd like to talk about a [Range Rover Classic] that is [restored and modified]."
+
+## Tools and libraries
+
+- [vgpu, WebGPU for agents](ideas/vgpu.md): A WebGPU library from Vercel built for agents to drive, with an MCP server, searchable examples and a validator.
+- [React Three Fiber and its examples](ideas/react-three-fiber.md): The React renderer for three.js most 3D sites use; its examples page is the place to start any 3D idea.

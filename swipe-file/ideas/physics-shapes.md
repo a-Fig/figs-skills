@@ -17,8 +17,9 @@ A pile of 3D shapes under the headline; the cursor and clicks knock them around.
 
 **Where it fits.** 3D studios, playful brands, games.
 
-**Building it.** R3F + a physics engine (Rapier/cannon).
+**Building it.** R3F + a physics engine (Rapier/cannon); see [React Three Fiber and its examples](react-three-fiber.md).
 
 ## Seen
 
-- 3D storytelling studio (URL not found yet), shown in @pierredelcourr (Pierre)'s reel "10 website effects that don't feel like AI slop" (video inspo @niki.aroca) (2026-12-06, around 0:31): https://www.instagram.com/reel/DgnR4v4IO-t/
+- [Lusion](https://lusion.co), shown in @pierredelcourr (Pierre)'s reel "10 website effects that don't feel like AI slop" (video inspo @niki.aroca) (2026-12-06, around 0:31): https://www.instagram.com/reel/DgnR4v4IO-t/
+- [Lusion](https://lusion.co), shown as a React Three Fiber showcase in @charles.unemployed (Charles Liu)'s reel "10/10 niche GH libraries to unslop your AI designs (part 3)" (2026-11-21, around 0:45): https://www.instagram.com/reel/DgAxaTNR1QZ/

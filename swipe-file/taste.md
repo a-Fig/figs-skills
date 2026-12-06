@@ -8,3 +8,7 @@ What we've learned about the user's eye, from what they send and how they react 
 - Most of what they sent is motion and space rather than static layout: menus that morph from the button, pages that slide aside to reveal what's under them, heroes that grow, shrink or pull back. Things move as if physically connected.
 - The fifth was different in kind: a form redesigned by crossing two unrelated objects (a school fill-in-the-blank sheet and a car inquiry form). That points at liking a concept, not just an effect.
 - No reactions to individual items yet. When the user says which ones they love or dislike, record it here.
+
+## 2026-12-06, sixth link (a reel of GitHub libraries)
+
+- Another "unslop your AI designs" list, but of tools rather than finished sites: a liquid chrome logo, live clouds over real 3D maps, a WebGPU library for agents, a fluid simulation, React Three Fiber. The user cares about what agents can actually build with, not only what looks good, so a tool that makes an idea reachable is worth filing.

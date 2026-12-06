@@ -2,6 +2,16 @@
 
 Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
 
+## https://www.instagram.com/reel/DgAxaTNR1QZ/
+
+@charles.unemployed (Charles Liu), "10/10 niche GH libraries to unslop your AI designs (part 3)", posted 2026-11-21. Shared 2026-12-06.
+
+- [Liquid chrome logo](ideas/liquid-chrome-logo.md)
+- [Live clouds over a real place](ideas/live-clouds-over-real-places.md)
+- [vgpu, WebGPU for agents](ideas/vgpu.md)
+- [Neon fluid that follows the cursor](ideas/fluid-cursor.md)
+- [React Three Fiber and its examples](ideas/react-three-fiber.md), which also identified the site behind [shapes you can knock around](ideas/physics-shapes.md) as Lusion
+
 ## https://www.instagram.com/reel/DgnR4v4IO-t/
 
 @pierredelcourr (Pierre), "10 website effects that don't feel like AI slop" (video inspo @niki.aroca), posted 2026-12-06. Shared 2026-12-06.
