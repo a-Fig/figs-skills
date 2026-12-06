@@ -1,0 +1,26 @@
+# Taste
+
+What we've learned about the user's eye, from what they send and how they react to it. Each note says what it's based on, so a later session can tell a pattern from a single data point. Rewrite notes as evidence grows; delete ones that turn out wrong.
+
+## 2026-12-06, first batch (5 Instagram reels)
+
+- Four of the five were lists titled "...that don't feel like AI slop". The user is actively looking for ways out of the generic AI-built look: the centered hero with headline, subtext, two buttons and a logo row; the burger menu that opens a plain list. Treat those defaults as the thing to beat.
+- Most of what they sent is motion and space rather than static layout: menus that morph from the button, pages that slide aside to reveal what's under them, heroes that grow, shrink or pull back. Things move as if physically connected.
+- The fifth was different in kind: a form redesigned by crossing two unrelated objects (a school fill-in-the-blank sheet and a car inquiry form). That points at liking a concept, not just an effect.
+- No reactions to individual items yet. When the user says which ones they love or dislike, record it here.
+
+## 2026-12-06, sixth link (a reel of GitHub libraries)
+
+- Another "unslop your AI designs" list, but of tools rather than finished sites: a liquid chrome logo, live clouds over real 3D maps, a WebGPU library for agents, a fluid simulation, React Three Fiber. The user cares about what agents can actually build with, not only what looks good, so a tool that makes an idea reachable is worth filing.
+
+## 2026-12-06, a color reel, and a request for a Color section
+
+- The user asked for a Color section in the index, along with a reel about adding one complementary accent to a two-color palette. Color is something they want to think about deliberately, not leave to defaults. This is the first color note, so there's no pattern yet in which palettes they like.
+- Third reel from the same creator (@charles.unemployed), part 1 of his GitHub-libraries series. The user keeps coming back to his "unslop" lists, so his other parts and posts are likely worth a look when we need more.
+- 2026-12-06: a second and then a third reel on the same color rule (two quiet colors, one loud accent). Three sends on one idea in a row: the user is drawn to simple color rules that give a page a clear focal point. When designing with them, a page's palette probably deserves its own step.
+
+## 2026-12-06, a batch of eight from Niki Aroca
+
+- Niki Aroca is now the creator the user sends most (eleven reels), across color, heroes and posters. Their other posts are the first place to look for more.
+- The accent-color rule now has seven reels behind it. It's the strongest signal in this file: treat a page's palette as a deliberate step, with one loud color on the thing that matters.
+- New this batch: graphic design beyond the web (posters, ads, product imagery), and a way of working (name the flaw, make one specific fix) rather than a look. The user is interested in how to iterate on a visual, not only in finished examples.
