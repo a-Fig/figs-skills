@@ -2,6 +2,12 @@
 
 Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
 
+## https://www.instagram.com/reel/DeQI6XYkS6r/
+
+@academaai (Academa), "Try manimgx!", posted 2026-10-08. Shared 2026-12-06.
+
+- [ManimGX, animated videos from a sentence](ideas/manimgx.md)
+
 ## https://www.instagram.com/reel/Dei6J0AvlXw/
 
 @buildwithbyron (Byron), "Plenty of animation styles you can get Claude to do for you", posted 2026-10-16. Shared 2026-12-06.

@@ -87,3 +87,4 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 - [Mobbin, real app screens and flows](ideas/mobbin.md): 600k+ screens and flows from shipped apps; answers "how do the best apps do X?".
 - [Refero, product screens by pattern](ideas/refero.md): 125k+ real product screens and 8k flows, searchable by pattern, with an MCP server.
 - [Page Flows, recorded user journeys](ideas/page-flows.md): Recorded end-to-end flows (onboarding, checkout, cancelling) for the steps between screens.
+- [ManimGX, animated videos from a sentence](ideas/manimgx.md): Free animation engine for agents (Manim rebuilt on a GPU core): describe a video and Claude writes and renders it.
