@@ -19,4 +19,4 @@ More than 125,000 real product screens and 8,000 flows, searchable by pattern.
 
 ## Seen
 
-- [refero.design](https://refero.design), carried over from the steal-great-ui skill (since merged into this one) on 2026-12-06.
+- [refero.design](https://refero.design), carried over from the original steal-great-ui skill, before the swipe file was merged into it, on 2026-12-06.

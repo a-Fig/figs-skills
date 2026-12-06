@@ -19,4 +19,4 @@ Meta's design system, worth browsing for ideas even when a project doesn't use i
 
 ## Seen
 
-- [astryx.atmeta.com](https://astryx.atmeta.com/), carried over from the steal-great-ui skill (since merged into this one) on 2026-12-06.
+- [astryx.atmeta.com](https://astryx.atmeta.com/), carried over from the original steal-great-ui skill, before the swipe file was merged into it, on 2026-12-06.

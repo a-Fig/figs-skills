@@ -1,11 +1,11 @@
 ---
-name: swipe-file
+name: steal-great-ui
 description: >
-  The user's swipe file: a growing git library of UI and design ideas they've spotted in the
-  wild (Instagram reels, YouTube, websites, friends' work), kept in this skill's own folder,
-  plus the big catalogues of shipped product UI (Astryx, Mobbin, Refero, Page Flows) and the
-  method for getting inspired before designing instead of designing from your own head.
-  Use it in two directions. When the user shares something they liked (a link, a reel, a
+  Get inspired before you design, then steal the best ideas. Holds the user's swipe file (a
+  growing git library of UI and design ideas they've spotted in the wild: Instagram reels,
+  YouTube, websites, friends' work, kept in this skill's own folder), points at the big
+  catalogues of shipped product UI (Astryx, Mobbin, Refero, Page Flows), and sets out the
+  method for designing from them instead of from your own head. Use it in two directions. When the user shares something they liked (a link, a reel, a
   screenshot, a description of something they saw) or says "save this", "add this to the
   swipe file" or "remember this design", take it in and file the ideas. Before building or
   redesigning any screen, component, page or user flow (dashboard, landing page, settings,
@@ -14,7 +14,9 @@ description: >
   or what's in the swipe file, look through it and the catalogues first.
 ---
 
-# Swipe file
+# Steal great UI
+
+## The swipe file
 
 Designers keep swipe files: a stash of things other people made that were good. Not to copy
 them, but because fresh ideas mostly come from combining things you've seen, and nobody

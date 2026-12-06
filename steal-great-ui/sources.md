@@ -117,7 +117,7 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## steal-great-ui skill
 
-Its references (Astryx, Mobbin, Refero, Page Flows) were copied in on request, 2026-12-06. The skill itself was later merged into this one.
+Its references (Astryx, Mobbin, Refero, Page Flows) were copied in on request, 2026-12-06. The swipe file was later merged into that skill, under its name.
 
 - [Astryx, Meta's design system](ideas/astryx.md)
 - [Mobbin, real app screens and flows](ideas/mobbin.md)
