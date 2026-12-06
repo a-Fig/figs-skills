@@ -46,6 +46,7 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 - [Object made of particles](ideas/particle-object.md): Up to 30,000 particles form an object (a rocket) that scatters as your cursor passes through.
 - [Point-cloud portrait](ideas/point-cloud-portrait.md): Thousands of dots form a portrait, then scatter and re-form into new shapes as you scroll.
 - [Neon fluid that follows the cursor](ideas/fluid-cursor.md): Moving the mouse pours glowing, smoke-like fluid that swirls and fades.
+- [Holographic foil card](ideas/holographic-foil-card.md): A card that tilts toward the pointer and shines like a rare trading card. Pure CSS; good for discounts, gift and welcome cards.
 
 ## 3D worlds and galleries
 
@@ -53,14 +54,21 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 - [Curved drag gallery](ideas/curved-drag-gallery.md): Projects hang on the inside of a curved wall that you drag to spin around you.
 - [Photo spiral](ideas/photo-spiral.md): Photos wrap around a giant 3D spiral, and scrolling swings each one into view.
 - [Live clouds over a real place](ideas/live-clouds-over-real-places.md): Volumetric clouds rendered live over photoreal 3D maps of real places (Fuji, Tokyo, London).
+- [Real 3D scan that dissolves into dust](ideas/scan-dissolves-to-dust.md): Photoreal scans of real places or objects rendered live, which crumble into drifting particles.
 
 ## Collage and texture
 
 - [Paper cut-out collage](ideas/paper-cutout-collage.md): A cut-out photo of the person with 3D objects (mics, YouTube logos) bursting out of their head, like a paper collage.
+- [Shader effects on real HTML](ideas/shaders-on-real-html.md): Real buttons and cards that shatter like glass, burn, or render as ASCII or dithered pixels.
+
+## Typography and layout
+
+- [Text that flows around moving shapes](ideas/text-flows-around-shapes.md): Magazine-style text that wraps tightly around images and shapes, even moving ones, and reflows as they pass.
 
 ## Color
 
 - [One accent from across the color wheel](ideas/complementary-accent.md): Two base colors that belong together, plus one complementary accent on the hero subject and the main button only. Ghostly to glowing.
+- [Grainy moving gradient](ideas/grainy-shader-gradient.md): A slow, film-grained gradient background designed in an editor and pasted in as code.
 
 ## Forms and copy
 

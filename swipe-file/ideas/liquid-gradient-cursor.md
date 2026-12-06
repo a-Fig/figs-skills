@@ -17,7 +17,7 @@ A full-page liquid gradient that your mouse stirs like paint.
 
 **Where it fits.** Creative agencies, music, anything where mood beats information.
 
-**Building it.** WebGL fluid shader (see [neon fluid that follows the cursor](fluid-cursor.md)) or a lighter noise-gradient shader with mouse influence; [Paper Shaders](https://shaders.paper.design) has ready-made mesh gradients.
+**Building it.** WebGL fluid shader (see [neon fluid that follows the cursor](fluid-cursor.md)) or a lighter noise-gradient shader with mouse influence; [Paper Shaders](https://shaders.paper.design) has ready-made mesh gradients. For a calmer version that doesn't react to the mouse, see the [grainy moving gradient](grainy-shader-gradient.md).
 
 ## Seen
 

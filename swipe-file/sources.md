@@ -2,6 +2,16 @@
 
 Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
 
+## https://www.instagram.com/reel/Df7mTtgxcId/
+
+@charles.unemployed (Charles Liu), "10/10 niche GH libraries to unslop your AI designs (part 1)", posted 2026-11-19. Shared 2026-12-06.
+
+- [Real 3D scan that dissolves into dust](ideas/scan-dissolves-to-dust.md)
+- [Shader effects on real HTML](ideas/shaders-on-real-html.md)
+- [Text that flows around moving shapes](ideas/text-flows-around-shapes.md)
+- [Holographic foil card](ideas/holographic-foil-card.md)
+- [Grainy moving gradient](ideas/grainy-shader-gradient.md)
+
 ## https://www.instagram.com/reel/DgF9JR-RDdB/
 
 @charles.unemployed (Charles Liu), "the aquarium one actually glows", posted 2026-11-23. Shared 2026-12-06.

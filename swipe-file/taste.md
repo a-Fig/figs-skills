@@ -16,3 +16,4 @@ What we've learned about the user's eye, from what they send and how they react 
 ## 2026-12-06, a color reel, and a request for a Color section
 
 - The user asked for a Color section in the index, along with a reel about adding one complementary accent to a two-color palette. Color is something they want to think about deliberately, not leave to defaults. This is the first color note, so there's no pattern yet in which palettes they like.
+- Third reel from the same creator (@charles.unemployed), part 1 of his GitHub-libraries series. The user keeps coming back to his "unslop" lists, so his other parts and posts are likely worth a look when we need more.
