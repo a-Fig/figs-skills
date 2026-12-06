@@ -61,6 +61,11 @@ it is concretely enough to build, and why it works. Credit the creator and the s
 the site's real URL when the video hides it behind "comment X for the links", since the live
 site is the best reference there is. When you can't find it, say so in the note.
 
+Tools and libraries are the same, with one condition from the user: a tool goes in as
+something to build with only if you can find it and it's free to use (check the license and
+pricing). Otherwise file the idea on its own, and keep the tool only as a reference to
+reverse-engineer.
+
 Not everything will be a web effect. A friend's poster, a restaurant menu, the way an app
 words its errors: if the user thought it was worth sending, it's worth filing. Add areas to
 the index when something doesn't fit, rather than forcing it into one that almost does.
