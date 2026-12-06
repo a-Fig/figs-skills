@@ -11,7 +11,7 @@ Meta's design system, worth browsing for ideas even when a project doesn't use i
 
 **What it is.** A full design system with ready-made templates for the screens apps keep needing (dashboards, tables, wizards, settings, login, AI chat, kanban, IDE, file explorer, galleries), plus components, themes and a playground to try them in.
 
-**Why it matters.** This file is mostly expressive moments: heroes, menus, cursors. Astryx covers the opposite end, the everyday product screens where craft shows in density, hierarchy and states. It's the favourite reference in the [steal-great-ui](../../steal-great-ui/SKILL.md) skill.
+**Why it matters.** This file is mostly expressive moments: heroes, menus, cursors. Astryx covers the opposite end, the everyday product screens where craft shows in density, hierarchy and states. It's the user's favourite of the product catalogues.
 
 **Where it fits.** Any app UI: settings, tables, onboarding, an AI chat screen. Pair a solid Astryx-style structure with one idea from this file for character.
 
@@ -19,4 +19,4 @@ Meta's design system, worth browsing for ideas even when a project doesn't use i
 
 ## Seen
 
-- [astryx.atmeta.com](https://astryx.atmeta.com/), carried over from the [steal-great-ui](../../steal-great-ui/SKILL.md) skill on 2026-12-06.
+- [astryx.atmeta.com](https://astryx.atmeta.com/), carried over from the original steal-great-ui skill, before the swipe file was merged into it, on 2026-12-06.
