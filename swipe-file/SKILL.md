@@ -1,0 +1,82 @@
+---
+name: swipe-file
+description: >
+  The user's swipe file: a growing git library of UI and design ideas they've spotted in the
+  wild (Instagram reels, YouTube, websites, friends' work), kept at ~/swipe-file. Use it in two
+  directions. When the user shares something they liked (a link, a reel, a screenshot, a
+  description of something they saw) or says "save this", "add this to the swipe file" or
+  "remember this design", take it in and file the ideas. When you're about to design,
+  redesign or ideate on anything visual (a page, hero, nav, form, flow, interaction, brand),
+  or the user asks for ideas or what's in the swipe file, look through it first.
+---
+
+# Swipe file
+
+Designers keep swipe files: a stash of things other people made that were good. Not to copy
+them, but because fresh ideas mostly come from combining things you've seen, and nobody
+remembers what they've seen at the moment they need it. Left alone, a model designs from the
+average of everything it has read, which is exactly the look the user is trying to escape:
+the centered hero with a headline, a line of text, two buttons and a logo row; the burger
+that opens a plain list. This library is the counterweight. It's a record of specific,
+surprising things real people chose to make, which the user liked enough to send you.
+
+It lives at `~/swipe-file`, a clone of the private repo `a-Fig/swipe-file`. Clone it if it's
+missing, pull before you read, and commit and push when you add to it, so every machine and
+session sees the same library.
+
+## What's in it
+
+`INDEX.md` is the map: every idea in one line, grouped by what it's for. Each idea has a note
+in `ideas/` saying what it is, why it works, where it fits and how it's built, with frame
+strips in `media/` and every place it was seen. `sources.md` logs each link that came in, so
+nothing gets taken in twice. `taste.md` is what we've learned about the user's eye: what they
+keep sending, what they react to, what they've said they dislike. Over time that file is
+worth more than any single idea, so keep it honest and say what each note is based on.
+
+Read a few notes before you add one; the first batch sets the shape, and it's worth keeping
+consistent so the library stays easy to scan.
+
+## Taking things in
+
+Watch it properly. A caption is marketing; the idea is in the frames. On this machine,
+`uv run --no-project --with yt-dlp yt-dlp` downloads public Instagram reels and YouTube
+videos without logging in, ffmpeg tiles frames into contact sheets you can read as images,
+and faster-whisper transcribes the voiceover (the machine notes in CLAUDE.md cover the quirks
+of both). For a live site, open it in a browser and use it, because the motion is usually the
+point and a screenshot misses it.
+
+One link is usually many ideas: "10 navigations that don't feel like AI slop" became ten
+notes, not one. And one idea is often seen many times: the Lando Norris helmet reveal turned
+up in two different reels in the first batch. Add the new sighting to the existing note
+instead of writing a second one.
+
+The useful part of a note is what transfers. "Cool cursor effect" means nothing in six months.
+"The cursor is a lens onto a second layer of the same image, so moving the mouse tells a
+story (his face, then his helmet)" is something you can steal for a product page. Write what
+it is concretely enough to build, and why it works. Credit the creator and the site, and find
+the site's real URL when the video hides it behind "comment X for the links", since the live
+site is the best reference there is. When you can't find it, say so in the note.
+
+Not everything will be a web effect. A friend's poster, a restaurant menu, the way an app
+words its errors: if the user thought it was worth sending, it's worth filing. Add areas to
+the index when something doesn't fit, rather than forcing it into one that almost does.
+
+When you're done, tell the user briefly what you filed and anything you weren't sure of.
+
+## Using it
+
+Before designing, read `INDEX.md` and `taste.md` with the task in mind and pull the handful of
+ideas that could fit, including from areas that seem unrelated. The fill-in-the-blank form
+came from crossing an English worksheet with a car inquiry form; that kind of collision is
+where the good ideas are. Look at the frames, not only the words. Then bring the user a few
+concrete directions, each saying which ideas it draws on, before you build.
+
+It's fuel, not a menu. One strong idea carried through a page beats five effects stacked up,
+and an idea has to suit the product: a drivable 3D world is perfect for a playful portfolio
+and wrong for a clinic's booking page. Motion preferences, accessibility and performance
+still apply to everything you take from here.
+
+When the user reacts to an idea, in either direction, that belongs in `taste.md`.
+
+[steal-great-ui](../steal-great-ui/SKILL.md) is the other half: it points at large catalogues
+of shipped product UI. This one is the user's own eye.
