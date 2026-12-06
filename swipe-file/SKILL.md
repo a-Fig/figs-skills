@@ -28,6 +28,10 @@ what the next session reads. Pull before you read, and commit and push when you 
 every machine sees the same library. Keep that clone on `main`: it's the live copy of all
 the user's skills, so do other branch work in a worktree.
 
+The user has OK'd standard additions going to `main` without asking: new or updated notes and
+media, `INDEX.md`, `sources.md` and `taste.md`. Push them directly, or merge your own PR.
+Changes to this file or to how the library is organised still need the user's OK.
+
 ## What's in it
 
 `INDEX.md` is the map: every idea in one line, grouped by what it's for. Each idea has a note
