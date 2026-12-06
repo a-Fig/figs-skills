@@ -2,6 +2,12 @@
 
 Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
 
+## https://www.instagram.com/reel/DebfVQahw30/
+
+@ox8erlin (Berlin), "Just comment 'anatomy' and I'll send it over", posted 2026-10-13. Shared 2026-12-06.
+
+- [Isometric figures that explain how things work](ideas/isometric-explainer-figures.md)
+
 ## https://www.instagram.com/reel/DeQI6XYkS6r/
 
 @academaai (Academa), "Try manimgx!", posted 2026-10-08. Shared 2026-12-06.

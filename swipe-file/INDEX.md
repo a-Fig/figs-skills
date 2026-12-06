@@ -88,3 +88,4 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 - [Refero, product screens by pattern](ideas/refero.md): 125k+ real product screens and 8k flows, searchable by pattern, with an MCP server.
 - [Page Flows, recorded user journeys](ideas/page-flows.md): Recorded end-to-end flows (onboarding, checkout, cancelling) for the steps between screens.
 - [ManimGX, animated videos from a sentence](ideas/manimgx.md): Free animation engine for agents (Manim rebuilt on a GPU core): describe a video and Claude writes and renders it.
+- [Isometric figures that explain how things work](ideas/isometric-explainer-figures.md): Interactive isometric drawings of a system as a real object, via the Anatomy skill already in this repo.
