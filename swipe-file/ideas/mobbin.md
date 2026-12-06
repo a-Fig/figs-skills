@@ -19,4 +19,4 @@ A library of more than 600,000 screens and flows from real, shipped web and mobi
 
 ## Seen
 
-- [mobbin.com](https://mobbin.com), carried over from the [steal-great-ui](../../steal-great-ui/SKILL.md) skill on 2026-12-06.
+- [mobbin.com](https://mobbin.com), carried over from the steal-great-ui skill (since merged into this one) on 2026-12-06.

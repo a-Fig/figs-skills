@@ -19,4 +19,4 @@ Recordings of real end-to-end user flows, such as onboarding, checkout and cance
 
 ## Seen
 
-- [pageflows.com](https://pageflows.com), carried over from the [steal-great-ui](../../steal-great-ui/SKILL.md) skill on 2026-12-06.
+- [pageflows.com](https://pageflows.com), carried over from the steal-great-ui skill (since merged into this one) on 2026-12-06.

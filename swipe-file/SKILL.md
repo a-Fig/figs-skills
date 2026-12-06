@@ -2,13 +2,16 @@
 name: swipe-file
 description: >
   The user's swipe file: a growing git library of UI and design ideas they've spotted in the
-  wild (Instagram reels, YouTube, websites, friends' work), kept in this skill's own folder.
-  Use it in two
-  directions. When the user shares something they liked (a link, a reel, a screenshot, a
-  description of something they saw) or says "save this", "add this to the swipe file" or
-  "remember this design", take it in and file the ideas. When you're about to design,
-  redesign or ideate on anything visual (a page, hero, nav, form, flow, interaction, brand),
-  or the user asks for ideas or what's in the swipe file, look through it first.
+  wild (Instagram reels, YouTube, websites, friends' work), kept in this skill's own folder,
+  plus the big catalogues of shipped product UI (Astryx, Mobbin, Refero, Page Flows) and the
+  method for getting inspired before designing instead of designing from your own head.
+  Use it in two directions. When the user shares something they liked (a link, a reel, a
+  screenshot, a description of something they saw) or says "save this", "add this to the
+  swipe file" or "remember this design", take it in and file the ideas. Before building or
+  redesigning any screen, component, page or user flow (dashboard, landing page, settings,
+  onboarding, checkout, chat, hero, nav, form, brand), when the user says a UI looks bad,
+  generic or "AI-looking" or wants it "Linear-level" or polished, or when they ask for ideas
+  or what's in the swipe file, look through it and the catalogues first.
 ---
 
 # Swipe file
@@ -84,11 +87,33 @@ When you're done, tell the user briefly what you filed and anything you weren't 
 
 ## Using it
 
-Before designing, read `INDEX.md` and `taste.md` with the task in mind and pull the handful of
-ideas that could fit, including from areas that seem unrelated. The fill-in-the-blank form
-came from crossing an English worksheet with a car inquiry form; that kind of collision is
-where the good ideas are. Look at the frames, not only the words. Then bring the user a few
-concrete directions, each saying which ideas it draws on, before you build.
+What you design from your own head comes out generic. The best ideas already exist, in things
+the user sent you and in real products that thousands of designers iterated on, so go find
+them before you build. The bar is Linear, Stripe, Vercel and Adobe. Spend real effort on
+this step; it's the important part, not a formality.
+
+1. **Name the pattern.** What is this, really? A settings page, a filterable table,
+   onboarding, an empty state, a command palette, an AI chat, a portfolio hero.
+2. **Read this library.** Read `INDEX.md` and `taste.md` with the task in mind and pull the
+   handful of ideas that could fit, including from areas that seem unrelated. The
+   fill-in-the-blank form came from crossing an English worksheet with a car inquiry form;
+   that kind of collision is where the good ideas are. Look at the frames, not only the words.
+3. **Look wide in the catalogues.** For product screens and flows, pull several references
+   from more than one of the catalogues under "Tools and libraries" in `INDEX.md`, favouring
+   products known for craft. Astryx (Meta's design system) is the favourite: browse its
+   templates even when the project doesn't use it. Mobbin and Refero answer "how do the best
+   apps do X?", and Page Flows shows the steps between screens. Use their MCP servers when
+   they're connected; otherwise browse the sites. If the user names a site they like, that's
+   reference number one.
+4. **Collect the best ideas.** For each reference, note the one or two things it does
+   unusually well: "Linear's dense rows with hover actions", "Stripe's one-column checkout
+   with inline validation", "the cursor is a lens onto a second layer". Show the user a few
+   concrete directions, each saying which ideas it draws on, before you build.
+5. **Combine and steal.** Build from the strongest ideas rather than averaging them. If your
+   result looks worse than the references, go back and look again.
+
+Steal ideas, patterns, structure and whole flows, not just screens. Don't copy logos, brand
+assets or proprietary copy. For a big UI, send subagents to gather references in parallel.
 
 It's fuel, not a menu. One strong idea carried through a page beats five effects stacked up,
 and an idea has to suit the product: a drivable 3D world is perfect for a playful portfolio
@@ -97,5 +122,7 @@ still apply to everything you take from here.
 
 When the user reacts to an idea, in either direction, that belongs in `taste.md`.
 
-[steal-great-ui](../steal-great-ui/SKILL.md) is the other half: it points at large catalogues
-of shipped product UI. This one is the user's own eye.
+The two kinds of source do different jobs. The catalogues show what works at scale for
+everyday product screens, where craft shows in density, hierarchy and states. The ideas the
+user sent are their own eye, and they give a page its character. A solid catalogue-backed
+structure with one idea from this file carried through it is usually the right mix.
