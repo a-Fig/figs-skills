@@ -2,6 +2,15 @@
 
 Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
 
+## steal-great-ui skill
+
+Its references (Astryx, Mobbin, Refero, Page Flows) were copied in on request, 2026-12-06. That skill still has them too.
+
+- [Astryx, Meta's design system](ideas/astryx.md)
+- [Mobbin, real app screens and flows](ideas/mobbin.md)
+- [Refero, product screens by pattern](ideas/refero.md)
+- [Page Flows, recorded user journeys](ideas/page-flows.md)
+
 ## https://www.instagram.com/reel/DgAxaTNR1QZ/
 
 @charles.unemployed (Charles Liu), "10/10 niche GH libraries to unslop your AI designs (part 3)", posted 2026-11-21. Shared 2026-12-06.

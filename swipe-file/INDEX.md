@@ -66,3 +66,7 @@ Every idea in one line, grouped by what it's for. Frames and details are in each
 
 - [vgpu, WebGPU for agents](ideas/vgpu.md): A WebGPU library from Vercel built for agents to drive, with an MCP server, searchable examples and a validator.
 - [React Three Fiber and its examples](ideas/react-three-fiber.md): The React renderer for three.js most 3D sites use; its examples page is the place to start any 3D idea.
+- [Astryx, Meta's design system](ideas/astryx.md): Templates, components and themes for everyday product screens (dashboards, settings, AI chat), with a free MCP server.
+- [Mobbin, real app screens and flows](ideas/mobbin.md): 600k+ screens and flows from shipped apps; answers "how do the best apps do X?".
+- [Refero, product screens by pattern](ideas/refero.md): 125k+ real product screens and 8k flows, searchable by pattern, with an MCP server.
+- [Page Flows, recorded user journeys](ideas/page-flows.md): Recorded end-to-end flows (onboarding, checkout, cancelling) for the steps between screens.
