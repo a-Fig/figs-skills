@@ -70,6 +70,12 @@ Not everything will be a web effect. A friend's poster, a restaurant menu, the w
 words its errors: if the user thought it was worth sending, it's worth filing. Add areas to
 the index when something doesn't fit, rather than forcing it into one that almost does.
 
+A big batch of links goes faster with subagents, and the user is happy for you to use them.
+What has worked: download and transcribe everything yourself in one run (one whisper process,
+not one per reel), group the reels by theme, give each group to a helper that drafts notes
+and frames, and keep `INDEX.md`, `sources.md`, `taste.md` and any shared note for yourself
+so two helpers never edit the same file.
+
 When you're done, tell the user briefly what you filed and anything you weren't sure of.
 
 ## Using it
