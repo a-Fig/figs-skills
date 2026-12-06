@@ -2,6 +2,12 @@
 
 Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
 
+## https://www.instagram.com/reel/DfIaULMIRC-/
+
+@niki.aroca (Niki Aroca), "You don't need more colors. You just need one that stands out.", posted 2026-10-30. Shared 2026-12-06.
+
+- [Two quiet colors, one loud accent](ideas/complementary-accent.md) (a third sighting, merged into the existing note)
+
 ## https://www.instagram.com/reel/DfS3uI5oK6d/
 
 @niki.aroca (Niki Aroca), "Quick tip: always use 2 soft colors and one loud color to make your website stand out", posted 2026-11-03. Shared 2026-12-06.
