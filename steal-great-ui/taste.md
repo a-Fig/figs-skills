@@ -42,3 +42,4 @@ Twelve concepts (four lanes, three each) were built for one sentence of copy, af
 - Liked from the twelve: a ring of agent tiles around the sentence that the logos lift out of and join, with messages flying along it and drag/click to send; and a crew of labelled agent cursors that fly in and type the sentence together. Both are things happening on their own, with the real agent logos as physical objects.
 - Also asked: the sentence on one or two lines, wording trimmed to the plain claim ("message each other through git"), and the logo tiles flanking "coding agents".
 - Based on one session and one owner's reactions; the other ten were not picked.
+- Final cut from the twelve: only l1 (agent cursors typing the sentence), p1 (the ring) and l3 (cute) survived; the owner called "everything else" very bad. Scroll-driven and touch-driven lanes were all dropped. The keepers share one trait: the agents act on their own, and you watch.
