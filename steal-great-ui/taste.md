@@ -43,3 +43,9 @@ Twelve concepts (four lanes, three each) were built for one sentence of copy, af
 - Also asked: the sentence on one or two lines, wording trimmed to the plain claim ("message each other through git"), and the logo tiles flanking "coding agents".
 - Based on one session and one owner's reactions; the other ten were not picked.
 - Final cut from the twelve: only l1 (agent cursors typing the sentence), p1 (the ring) and l3 (cute) survived; the owner called "everything else" very bad. Scroll-driven and touch-driven lanes were all dropped. The keepers share one trait: the agents act on their own, and you watch.
+
+## 2026-12-08, Murmur home page: the Questions accordion
+
+Four FAQ variants went up as preview links: a reading pane (list left, big answer right), everything open in a grid, a dark terminal that types the answers, and big editorial type with smooth motion. The owner picked none outright: "combine the original with animation and detail of D". So they kept the plain, familiar two-column accordion and added only craft: mono row numbers, a slide-open answer, a plus that turns into a minus, and other rows fading back on hover.
+
+- For a small, utilitarian part of a page, they chose the existing structure with refined motion over a new layout. The bold moves (the pane and the terminal) lost. This is one data point, and it fits "premium, not playful": craft in the details, not a concept.
