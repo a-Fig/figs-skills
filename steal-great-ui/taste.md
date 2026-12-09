@@ -33,3 +33,12 @@ Fourteen mockups were built from the three "don't feel like AI slop" reels (in `
 - Not starred: giant type, liquid gradient, point cloud, X-ray cursor, 3D runway fly-through, hyperspace tunnel, scroll comic, and a side-scrolling running world.
 - Claude had marked the physics figs and the project helix as the worst ("distracting", "hides the projects") and the comic, the running world and the X-ray lens as the best. The user starred the first two and none of the last three. Don't talk the user out of playful, tactile 3D on usability grounds, and don't assume a clever concept or an illustrated story beats a strong visual move.
 - Claude's reading, not the user's words: four of the six are polished, cinematic or product-like presentation (wordmark intro, iris onto a dark scene, exploded phone, agents building the page), and two are 3D objects you can grab. The hand-drawn, cartoon and data-toy directions got nothing.
+
+## 2026-12-08, Murmur home page: the sentence after the hero
+
+Twelve concepts (four lanes, three each) were built for one sentence of copy, after the owner said four plain text treatments were "all the same, no creativity". Reactions:
+
+- Of the first four (big centered sentence; same with agent logos inline; same over two cards; same on a navy panel), the best was the one with real agent logos as tilted white tiles inside the sentence. Plain restyled text got "hate them all".
+- Liked from the twelve: a ring of agent tiles around the sentence that the logos lift out of and join, with messages flying along it and drag/click to send; and a crew of labelled agent cursors that fly in and type the sentence together. Both are things happening on their own, with the real agent logos as physical objects.
+- Also asked: the sentence on one or two lines, wording trimmed to the plain claim ("message each other through git"), and the logo tiles flanking "coding agents".
+- Based on one session and one owner's reactions; the other ten were not picked.
