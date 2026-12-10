@@ -21,4 +21,4 @@ An animation engine built for AI agents: describe a video in plain English and t
 
 ## Seen
 
-- [ManimGX](https://github.com/academa-labs/manimgx), launched in @academaai (Academa)'s reel "Try manimgx!" (2026-10-08, around 2:45 for the setup line): https://www.instagram.com/reel/DeQI6XYkS6r/
+- [ManimGX](https://github.com/academa-labs/manimgx), launched in @academaai (Academa)'s reel "How these videos are made: manimgx" (2026-10-08, around 2:45 for the setup line): https://www.instagram.com/reel/DeQI6XYkS6r/

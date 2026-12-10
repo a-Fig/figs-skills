@@ -21,4 +21,4 @@ Cute, hand-drawn explainers on cream paper ("Where the rain goes", "A fishing ha
 
 ## Seen
 
-- [TinyCharts](https://april-zhu.com/tinycharts), shown in @artem.novitckii (artem novitckii)'s reel "Comment “ANIMATE” and I’ll send you all 7 skills + the install steps for each" (2026-12-08, around 0:30): https://www.instagram.com/p/DgswaiZB3As/
+- [TinyCharts](https://april-zhu.com/tinycharts), shown in @artem.novitckii (Artem Novitckii)'s reel "7 niche Claude skills that turn one sentence into a 3D animation" (2026-12-08, around 0:30): https://www.instagram.com/p/DgswaiZB3As/

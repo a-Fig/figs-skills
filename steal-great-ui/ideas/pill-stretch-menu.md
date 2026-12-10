@@ -21,4 +21,4 @@ A tiny pill at the top center stretches into a tall menu card when opened.
 
 ## Seen
 
-- "Your catalog, instantly re-shot." product (URL not found yet), shown in @kopp (Kopp, web designer)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:52): https://www.instagram.com/reel/DgbTe9aIbU8/
+- "Your catalog, instantly re-shot." product (URL not found yet), shown in @kopp (Kopp)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:52): https://www.instagram.com/reel/DgbTe9aIbU8/

@@ -21,4 +21,4 @@ The last section is a full-screen landscape with "The first Portuguese coffee"; 
 
 ## Seen
 
-- [Delta Cafés, "The First Portuguese Coffee"](https://deltacafes.com/en/the-azores-coffee), shown in @kopp (Kopp, web designer)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:08): https://www.instagram.com/p/DgtEFA2ItQ-/
+- [Delta Cafés, "The First Portuguese Coffee"](https://deltacafes.com/en/the-azores-coffee), shown in @kopp (Kopp)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:08): https://www.instagram.com/p/DgtEFA2ItQ-/

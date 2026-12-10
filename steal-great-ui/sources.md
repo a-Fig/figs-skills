@@ -4,7 +4,7 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/p/Dgt1cI2tKok/
 
-@bendoescareer, "All websites are in my bio :)", posted 2026-12-09. Shared 2026-12-09.
+@bendoescareer, "EPIC website effects", posted 2026-12-09. Shared 2026-12-09.
 
 - [A hand you interact with runs the site](ideas/interactive-hand-hero.md)
 - [Infinite wall of work you drag in any direction](ideas/infinite-drag-canvas.md)
@@ -15,19 +15,19 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/p/DgutYzAoixH/
 
-@niki.aroca (Niki Aroca), "Golden color ratio. Save for next time", posted 2026-12-09. Shared 2026-12-09.
+@niki.aroca (Niki Aroca), "Golden color ratio", posted 2026-12-09. Shared 2026-12-09.
 
 - [Four-color palette from one color, by the golden ratio](ideas/golden-ratio-palette.md)
 
 ## https://www.instagram.com/p/DguA0CJTWhl/
 
-@keith.s.uy (Keith Uy | Claude Code & AI), "Supabase comes up almost every time you ask ChatGPT what backend to use. The reason is boring: they wrote a page for almost every...", posted 2026-12-09. Shared 2026-12-09.
+@keith.s.uy (Keith Uy), "Supabase comes up almost every time you ask ChatGPT what backend to use", posted 2026-12-09. Shared 2026-12-09.
 
 - [One page per customer question, for AI search](ideas/answer-pages-for-ai-search.md)
 
 ## https://www.instagram.com/p/DgtEFA2ItQ-/
 
-@kopp (Kopp | Webdesigner), "Comment “FOOTER” and I’ll send you the whole collection.", posted 2026-12-08. Shared 2026-12-09.
+@kopp (Kopp), "7 footers that don't feel like AI slop", posted 2026-12-08. Shared 2026-12-09.
 
 - [Frosted glass footer over a shrinking CTA](ideas/frosted-glass-footer.md)
 - [Background reveal footer](ideas/background-reveal-footer.md)
@@ -39,14 +39,14 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/reel/Dgsr5lJhstl/
 
-@niki.aroca (Niki Aroca), "Save these for next time!", posted 2026-12-08. Shared 2026-12-09.
+@niki.aroca (Niki Aroca), "Three poster styles and their real names", posted 2026-12-08. Shared 2026-12-09.
 
 - [Ten poster styles to ask for by name](ideas/graphic-design-style-vocabulary.md)
 - [Inflatable logo](ideas/inflatable-logo.md)
 
 ## https://www.instagram.com/p/DgqszTNOySb/
 
-@ellydoesdesign (Elly• °:. *₊ ° . ☆), "Gonna only use Christmas songs in all my videos for the rest of 2026 :)", posted 2026-12-08. Shared 2026-12-09.
+@ellydoesdesign (Elly), "Three website tools to give a try", posted 2026-12-08. Shared 2026-12-09.
 
 - [Design Spells, small details with personality](ideas/design-spells.md)
 - [Huemint, palettes judged on a mockup](ideas/huemint.md)
@@ -54,7 +54,7 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/p/DgswaiZB3As/
 
-@artem.novitckii (artem novitckii), "Comment “ANIMATE” and I’ll send you all 7 skills + the install steps for each.", posted 2026-12-08. Shared 2026-12-09.
+@artem.novitckii (Artem Novitckii), "7 niche Claude skills that turn one sentence into a 3D animation", posted 2026-12-08. Shared 2026-12-09.
 
 - [Teardown, machines you can take apart](ideas/teardown-skill.md)
 - [Machine Skill, photoreal machines on real physics](ideas/machine-skill.md)
@@ -66,19 +66,19 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/p/DgsgDJgAc28/
 
-@alextsoi_ai (Alex Tsoi | AI with Alex), "comment "LOGO" for the link to the skill", posted 2026-12-08. Shared 2026-12-09.
+@alextsoi_ai (Alex Tsoi), "A logo from Claude is missing the rest of the brand kit", posted 2026-12-08. Shared 2026-12-09.
 
 - [Logo Design Skill, three options then a brand kit](ideas/logo-design-skill.md)
 
 ## https://www.instagram.com/reel/DgqLCtXhimk/
 
-@charles.unemployed (Charles Liu), "which one would you put on your wall? 🖼️", posted 2026-12-07. Shared 2026-12-09.
+@charles.unemployed (Charles Liu), "Four posters pairing a subject with a surprising material", posted 2026-12-07. Shared 2026-12-09.
 
 - [Subject from one world, material from another](ideas/subject-plus-material-poster.md)
 
 ## https://www.instagram.com/p/DgnSFKdxbBO/
 
-@charles.unemployed (Charles Liu), "the scroll one took me way too long 📜", posted 2026-12-06. Shared 2026-12-09.
+@charles.unemployed (Charles Liu), "Make your page feel like a real object", posted 2026-12-06. Shared 2026-12-09.
 
 - [Stack two or three effects until the page feels like an object](ideas/stacked-shader-scenes.md)
 - [Brush stroke that paints itself across the hero](ideas/brush-stroke-paints-itself.md)
@@ -87,19 +87,19 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/p/Dgn9RlnIP5r/
 
-@niki.aroca (Niki Aroca), "How to use Pantones color of the year", posted 2026-12-06. Shared 2026-12-09.
+@niki.aroca (Niki Aroca), "How to use Pantone's color of the year", posted 2026-12-06. Shared 2026-12-09.
 
 - [Two quiet colors, one loud accent](ideas/complementary-accent.md)
 
 ## https://www.instagram.com/p/Dgn5tBYK3PA/
 
-@kopp (Kopp | Webdesigner), "Comment “MCP” and I’ll send you my full guide on how to do this.", posted 2026-12-06. Shared 2026-12-09.
+@kopp (Kopp), "Designers aren't reinventing the wheel", posted 2026-12-06. Shared 2026-12-09.
 
 - [Details, a reference library your agent can remix](ideas/details-so.md)
 
 ## https://www.instagram.com/p/Dgi0rGOIn31/
 
-@kopp (Kopp | Webdesigner), "Comment “BUTTON” and I’ll send you all of the links.", posted 2026-12-04. Shared 2026-12-09.
+@kopp (Kopp), "11 buttons that don't feel like AI slop", posted 2026-12-04. Shared 2026-12-09.
 
 - [Arrow that pulls away like a drop of liquid](ideas/button-liquid-arrow.md)
 - [Bouncy button whose label tilts](ideas/button-bouncy-tilt.md)
@@ -112,14 +112,14 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/p/Dghu02nIVbv/
 
-@pierredelcourr (Pierre), "Save these components for your next project.", posted 2026-12-04. Shared 2026-12-09.
+@pierredelcourr (Pierre), "The most underrated component library", posted 2026-12-04. Shared 2026-12-09.
 
 - [Bencho, micro-interactions filtered by gesture](ideas/bencho.md)
 - [Dot-matrix file drop zone](ideas/dot-matrix-drop-zone.md)
 
 ## https://www.instagram.com/p/DggL9gwqxbW/
 
-@kopp (Kopp | Webdesigner), "Comment “HERO” and I’ll send you all of the links.", posted 2026-12-03. Shared 2026-12-09.
+@kopp (Kopp), "If your AI keeps giving you the same hero section", posted 2026-12-03. Shared 2026-12-09.
 
 - [Logo letters assemble, then lift](ideas/logo-assemble-reveal.md)
 - [Logo, swipe, fade](ideas/swipe-fade-hero.md)
@@ -142,7 +142,7 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/p/DgdsqAfKSs0/
 
-@kopp (Kopp | Webdesigner), "Comment “LIST” and I’ll send you all of the links.", posted 2026-12-02. Shared 2026-12-09.
+@kopp (Kopp), "10 services sections that don't feel like AI slop", posted 2026-12-02. Shared 2026-12-09.
 
 - [Service rows that unfold as you scroll](ideas/unfolding-service-rows.md)
 - [Section slides in at an angle, rows scale into place](ideas/tilted-section-scaling-rows.md)
@@ -157,13 +157,13 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/p/DgZBT-vR2WE/
 
-@nuhushaik (Nuhu Shaik), "Comment DESIGN and I’ll send you a free guide 🫱🏼‍🫲🏽👀", posted 2026-12-01. Shared 2026-12-09.
+@nuhushaik (Nuhu Shaik), "Claude can finally be creative", posted 2026-12-01. Shared 2026-12-09.
 
 - [Antialgorithm, step away from the average pick](ideas/antialgorithm-skill.md)
 
 ## https://www.instagram.com/p/DgKmsp3xCkv/
 
-@bendoescareer, "Five websites every vibe coder should know :)", posted 2026-11-25. Shared 2026-12-09.
+@bendoescareer, "Five websites every vibe coder should know", posted 2026-11-25. Shared 2026-12-09.
 
 - [React Bits, animated components to copy](ideas/react-bits.md)
 - [Watermelon UI, free landing sections and templates](ideas/watermelon-ui.md)
@@ -173,21 +173,21 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/p/DgBPH9DEfsP/
 
-@hugomxnning (Hugo Manning | Learn AI with Hugo), "Comment INSPO and I'll send you all 20 plus my entire website inspiration doc", posted 2026-11-21. Shared 2026-12-09.
+@hugomxnning (Hugo Manning), "20 things to make your website look less AI-made", posted 2026-11-21. Shared 2026-12-09.
 
 - [20 UI details to ask for by name](ideas/ui-detail-vocabulary.md)
 - [Grainy moving gradient](ideas/grainy-shader-gradient.md)
 
 ## https://www.instagram.com/p/DgA1lE8xWcG/
 
-@charles.unemployed (Charles Liu), "60/30/10 works on landing pages too 📐", posted 2026-11-21. Shared 2026-12-09.
+@charles.unemployed (Charles Liu), "60/30/10 works on landing pages too", posted 2026-11-21. Shared 2026-12-09.
 
 - [60/30/10 color split](ideas/color-60-30-10.md)
 - [Two quiet colors, one loud accent](ideas/complementary-accent.md)
 
 ## https://www.instagram.com/p/Df--4CtAgrf/
 
-@hugomxnning (Hugo Manning | Learn AI with Hugo), "Comment SITES and I'll send you the doc with every link 👇", posted 2026-11-21. Shared 2026-12-09.
+@hugomxnning (Hugo Manning), "The best inspiration sites I've found in six months", posted 2026-11-21. Shared 2026-12-09.
 
 - [Inspiration sites, sorted by what you need](ideas/inspiration-sites-by-need.md)
 - [UI SFX, free interface sounds](ideas/ui-sfx.md)
@@ -196,14 +196,14 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/p/DfkaW_qSQi-/
 
-@itsdesignertom (Tommy Geoco), "You asked us to review your portfolios, so we dig into a couple each live stream.", posted 2026-11-10. Shared 2026-12-09.
+@itsdesignertom (Tommy Geoco), "A portfolio that would get a callback", posted 2026-11-10. Shared 2026-12-09.
 
 - [A portfolio that would get a callback](ideas/portfolio-callback-review.md)
 - [Social links that preview where they go](ideas/social-link-hover-preview.md)
 
 ## https://www.instagram.com/reel/DgkeXDjoEe9/
 
-@niki.aroca (Niki Aroca), "Try these on your next hero section. Comment "HERO" and I'll send you all 7 of these.", posted 2026-12-05. Shared 2026-12-06.
+@niki.aroca (Niki Aroca), "7 hero sections that don't feel like templates", posted 2026-12-05. Shared 2026-12-06.
 
 - [Draw to enter](ideas/draw-to-enter.md)
 - [Split wordmark hero](ideas/split-wordmark-hero.md)
@@ -216,35 +216,35 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/reel/DgiO1JjIq0R/
 
-@niki.aroca (Niki Aroca), "What do you think of pantones color of the year?", posted 2026-12-04. Shared 2026-12-06.
+@niki.aroca (Niki Aroca), "What goes with Pantone's Aqua Splash?", posted 2026-12-04. Shared 2026-12-06.
 
 - [Two quiet colors, one loud accent](ideas/complementary-accent.md)
 
 
 ## https://www.instagram.com/reel/DgS1_oaIKud/
 
-@niki.aroca (Niki Aroca), "comment BIZ if you want to join my live design workshop", posted 2026-11-28. Shared 2026-12-06.
+@niki.aroca (Niki Aroca), "Six posters, each fixed by naming one flaw", posted 2026-11-28. Shared 2026-12-06.
 
 - [Name the flaw, make one specific fix](ideas/critique-then-fix-posters.md)
 
 
 ## https://www.instagram.com/reel/DgSwV6cI55u/
 
-@niki.aroca (Niki Aroca), "Comment DESIGN and I'll send you all the prompts to do this", posted 2026-11-28. Shared 2026-12-06.
+@niki.aroca (Niki Aroca), "Six more posters fixed one flaw at a time", posted 2026-11-28. Shared 2026-12-06.
 
 - [Name the flaw, make one specific fix](ideas/critique-then-fix-posters.md)
 
 
 ## https://www.instagram.com/reel/DgGIARQI_mT/
 
-@niki.aroca (Niki Aroca), "Comment STYLE and I'll send you all the prompts I used to generate these images.", posted 2026-11-23. Shared 2026-12-06.
+@niki.aroca (Niki Aroca), "Seven graphic design styles, three posters each", posted 2026-11-23. Shared 2026-12-06.
 
 - [Seven poster styles to ask for by name](ideas/graphic-design-style-vocabulary.md)
 
 
 ## https://www.instagram.com/reel/DgATmv3IwnW/
 
-@niki.aroca (Niki Aroca), "Which one is your favourite? Comment COLOR and I'll send you the full workflow to make these.", posted 2026-11-21. Shared 2026-12-06.
+@niki.aroca (Niki Aroca), "Product shots recolored with one accent", posted 2026-11-21. Shared 2026-12-06.
 
 - [Two quiet colors, one loud accent](ideas/complementary-accent.md)
 
@@ -264,13 +264,13 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/reel/DebfVQahw30/
 
-@ox8erlin (Berlin), "Just comment 'anatomy' and I'll send it over", posted 2026-10-13. Shared 2026-12-06.
+@ox8erlin (Berlin), "Anatomy, a skill that makes isometric animations", posted 2026-10-13. Shared 2026-12-06.
 
 - [Isometric figures that explain how things work](ideas/isometric-explainer-figures.md)
 
 ## https://www.instagram.com/reel/DeQI6XYkS6r/
 
-@academaai (Academa), "Try manimgx!", posted 2026-10-08. Shared 2026-12-06.
+@academaai (Academa), "How these videos are made: manimgx", posted 2026-10-08. Shared 2026-12-06.
 
 - [ManimGX, animated videos from a sentence](ideas/manimgx.md)
 
@@ -282,7 +282,7 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/reel/De2OoUexGU_/
 
-@quanhoang.ux (Quan Hoang), "As I promised, the ascii-reveal new version is published", posted 2026-10-23. Shared 2026-12-06.
+@quanhoang.ux (Quan Hoang), "The new version of ascii-reveal", posted 2026-10-23. Shared 2026-12-06.
 
 - [Content that decodes in through ASCII](ideas/ascii-decode-loading.md)
 
@@ -294,7 +294,7 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/reel/DfS3uI5oK6d/
 
-@niki.aroca (Niki Aroca), "Quick tip: always use 2 soft colors and one loud color to make your website stand out", posted 2026-11-03. Shared 2026-12-06.
+@niki.aroca (Niki Aroca), "Always use 2 soft colors and one loud color", posted 2026-11-03. Shared 2026-12-06.
 
 - [Two quiet colors, one loud accent](ideas/complementary-accent.md) (a second sighting, merged into the existing note)
 
@@ -310,7 +310,7 @@ Every link that came in, newest first, and what was filed from it. Check here be
 
 ## https://www.instagram.com/reel/DgF9JR-RDdB/
 
-@charles.unemployed (Charles Liu), "the aquarium one actually glows", posted 2026-11-23. Shared 2026-12-06.
+@charles.unemployed (Charles Liu), "The aquarium one actually glows", posted 2026-11-23. Shared 2026-12-06.
 
 - [Two quiet colors, one loud accent](ideas/complementary-accent.md)
 
@@ -364,7 +364,7 @@ Its references (Astryx, Mobbin, Refero, Page Flows) were copied in on request, 2
 
 ## https://www.instagram.com/reel/DggLclwKmJR/
 
-@kopp (Kopp, web designer), "7 hero sections that don't feel like AI slop", posted 2026-12-03. Shared 2026-12-06.
+@kopp (Kopp), "7 hero sections that don't feel like AI slop", posted 2026-12-03. Shared 2026-12-06.
 
 - [Small frame grows into the hero](ideas/frame-grows-into-hero.md)
 - [Hero that shrinks as you scroll](ideas/shrinking-hero.md)
@@ -376,7 +376,7 @@ Its references (Astryx, Mobbin, Refero, Page Flows) were copied in on request, 2
 
 ## https://www.instagram.com/reel/DgbTe9aIbU8/
 
-@kopp (Kopp, web designer), "10 navigations that don't feel like AI slop", posted 2026-12-02. Shared 2026-12-06.
+@kopp (Kopp), "10 navigations that don't feel like AI slop", posted 2026-12-02. Shared 2026-12-06.
 
 - [Morphing image menu](ideas/morphing-image-menu.md)
 - [Top bar grows into the menu](ideas/top-bar-morph.md)
@@ -391,6 +391,6 @@ Its references (Astryx, Mobbin, Refero, Page Flows) were copied in on request, 2
 
 ## https://www.instagram.com/reel/DgIqjzUu3dX/
 
-@ellydoesdesign (Elly), "Dear Founders" ep. 1, a redesign concept for @overlandprojects, posted 2026-11-24. Shared 2026-12-06.
+@ellydoesdesign (Elly), "Dear Founders ep. 1: a redesign concept for @overlandprojects", posted 2026-11-24. Shared 2026-12-06.
 
 - [Fill-in-the-blank form](ideas/fill-in-the-blank-form.md)

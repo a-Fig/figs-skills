@@ -22,4 +22,4 @@ Shader effects running over live HTML, so a real button or card can shatter like
 ## Seen
 
 - [Canvas UI](https://canvasui.dev), shown in @charles.unemployed (Charles Liu)'s reel "10/10 niche GH libraries to unslop your AI designs (part 1)" (2026-11-19, around 0:14): https://www.instagram.com/reel/Df7mTtgxcId/
-- [Canvas UI](https://canvasui.dev), credited with Paper Shaders for the stacked effects in @charles.unemployed (Charles Liu)'s reel "the scroll one took me way too long" (2026-12-06): https://www.instagram.com/p/DgnSFKdxbBO/ (see [stacked shader scenes](stacked-shader-scenes.md))
+- [Canvas UI](https://canvasui.dev), credited with Paper Shaders for the stacked effects in @charles.unemployed (Charles Liu)'s reel "Make your page feel like a real object" (2026-12-06): https://www.instagram.com/p/DgnSFKdxbBO/ (see [stacked shader scenes](stacked-shader-scenes.md))

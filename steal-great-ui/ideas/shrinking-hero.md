@@ -21,5 +21,5 @@ A classic full-bleed hero that shrinks into a rounded card as you start scrollin
 
 ## Seen
 
-- [Lassie ("You're a doctor. Not a machine.")](https://www.lassie.ai/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:09): https://www.instagram.com/reel/DggLclwKmJR/
-- [Lassie](https://www.lassie.ai/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:32; a second post of the same seven sites, captioned "If your AI keeps giving you the same hero section"): https://www.instagram.com/p/DggL9gwqxbW/
+- [Lassie ("You're a doctor. Not a machine.")](https://www.lassie.ai/), shown in @kopp (Kopp)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:09): https://www.instagram.com/reel/DggLclwKmJR/
+- [Lassie](https://www.lassie.ai/), shown in @kopp (Kopp)'s reel "If your AI keeps giving you the same hero section" (2026-12-03, around 0:32; a second post of the same seven sites): https://www.instagram.com/p/DggL9gwqxbW/

@@ -21,4 +21,4 @@ A bell curve with the tall middle marked "SAFE ZONE: the average best that all o
 
 ## Seen
 
-- [antialgorithm](https://github.com/mankidev/antialgorithm), shown in @nuhushaik (Nuhu Shaik)'s reel "Comment DESIGN and I’ll send you a free guide" (2026-12-01, around 0:08): https://www.instagram.com/p/DgZBT-vR2WE/
+- [antialgorithm](https://github.com/mankidev/antialgorithm), shown in @nuhushaik (Nuhu Shaik)'s reel "Claude can finally be creative" (2026-12-01, around 0:08): https://www.instagram.com/p/DgZBT-vR2WE/

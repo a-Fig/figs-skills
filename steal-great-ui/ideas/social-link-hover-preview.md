@@ -22,4 +22,4 @@ A plain list of links (X/Twitter, LinkedIn, Substack, Github, Resume); hover one
 
 ## Seen
 
-- [Mayank Kinger](https://www.kingermayank.com/), shown in @itsdesignertom (Tommy Geoco)'s reel "You asked us to review your portfolios, so we dig into a couple each live stream" (2026-11-10, around 0:08): https://www.instagram.com/p/DfkaW_qSQi-/
+- [Mayank Kinger](https://www.kingermayank.com/), shown in @itsdesignertom (Tommy Geoco)'s reel "A portfolio that would get a callback" (2026-11-10, around 0:08): https://www.instagram.com/p/DfkaW_qSQi-/

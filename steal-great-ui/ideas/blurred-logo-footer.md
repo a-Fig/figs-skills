@@ -21,4 +21,4 @@ A giant white logo mark sits behind the top edge of a black footer, and the foot
 
 ## Seen
 
-- [Visuvate](https://visuvate.com/), shown in @kopp (Kopp, web designer)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:39): https://www.instagram.com/p/DgtEFA2ItQ-/
+- [Visuvate](https://visuvate.com/), shown in @kopp (Kopp)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:39): https://www.instagram.com/p/DgtEFA2ItQ-/

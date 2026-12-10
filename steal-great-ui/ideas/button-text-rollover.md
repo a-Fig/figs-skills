@@ -21,4 +21,4 @@ A big rounded green "Learn More" button; on hover the label rolls up out of view
 
 ## Seen
 
-- [Viru](https://virugroup.com/) (site loads; the button wasn't checked live), shown in @kopp (Kopp, web designer)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:21): https://www.instagram.com/p/Dgi0rGOIn31/
+- [Viru](https://virugroup.com/) (site loads; the button wasn't checked live), shown in @kopp (Kopp)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:21): https://www.instagram.com/p/Dgi0rGOIn31/

@@ -25,4 +25,4 @@ Igloo Inc. does it in grey: a sculpted figure stands in a glass display case lik
 ## Seen
 
 - "YOUR BRAND" studio site (URL not found yet), shown in @pierredelcourr (Pierre)'s reel "10 website effects that don't feel like AI slop" (video inspo @niki.aroca) (2026-12-06, around 0:12): https://www.instagram.com/reel/DgnR4v4IO-t/
-- [Igloo Inc.](https://www.igloo.inc/), shown in @bendoescareer's reel "All websites are in my bio :)" ("EPIC website effects": dust hologram) (2026-12-09, around 0:22): https://www.instagram.com/p/Dgt1cI2tKok/
+- [Igloo Inc.](https://www.igloo.inc/), shown in @bendoescareer's reel "EPIC website effects" (as "dust hologram") (2026-12-09, around 0:22): https://www.instagram.com/p/Dgt1cI2tKok/

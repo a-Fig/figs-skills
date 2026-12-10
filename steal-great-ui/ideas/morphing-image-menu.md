@@ -21,4 +21,4 @@ The menu button morphs into a panel of links with photos, and every click morphs
 
 ## Seen
 
-- "Accelerate Ahead." site (URL not found yet), shown in @kopp (Kopp, web designer)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:07): https://www.instagram.com/reel/DgbTe9aIbU8/
+- "Accelerate Ahead." site (URL not found yet), shown in @kopp (Kopp)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:07): https://www.instagram.com/reel/DgbTe9aIbU8/

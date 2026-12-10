@@ -21,4 +21,4 @@ A free library of about 215 animated React pieces: 3D photo carousels, tilting c
 
 ## Seen
 
-- [React Bits](https://reactbits.dev), shown in @bendoescareer's reel "Five websites every vibe coder should know :)" (2026-11-25, around 0:07): https://www.instagram.com/p/DgKmsp3xCkv/
+- [React Bits](https://reactbits.dev), shown in @bendoescareer's reel "Five websites every vibe coder should know" (2026-11-25, around 0:07): https://www.instagram.com/p/DgKmsp3xCkv/

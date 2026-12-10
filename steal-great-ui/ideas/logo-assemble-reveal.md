@@ -21,5 +21,5 @@ The logo's letters slide into place in slices, then the whole logo moves up to r
 
 ## Seen
 
-- [Telha Clarke](https://telhaclarke.com.au/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:34): https://www.instagram.com/reel/DggLclwKmJR/
-- [Telha Clarke](https://telhaclarke.com.au/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:06; a second post of the same seven sites, captioned "If your AI keeps giving you the same hero section"): https://www.instagram.com/p/DggL9gwqxbW/
+- [Telha Clarke](https://telhaclarke.com.au/), shown in @kopp (Kopp)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:34): https://www.instagram.com/reel/DggLclwKmJR/
+- [Telha Clarke](https://telhaclarke.com.au/), shown in @kopp (Kopp)'s reel "If your AI keeps giving you the same hero section" (2026-12-03, around 0:06; a second post of the same seven sites): https://www.instagram.com/p/DggL9gwqxbW/

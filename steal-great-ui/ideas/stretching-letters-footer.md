@@ -21,4 +21,4 @@ The site is called "Normal is Boring", and the footer's huge "BORING" melts down
 
 ## Seen
 
-- [Normal is Boring](https://normalisboring.es/), shown in @kopp (Kopp, web designer)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:24): https://www.instagram.com/p/DgtEFA2ItQ-/
+- [Normal is Boring](https://normalisboring.es/), shown in @kopp (Kopp)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:24): https://www.instagram.com/p/DgtEFA2ItQ-/

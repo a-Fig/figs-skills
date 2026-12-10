@@ -21,5 +21,5 @@ Detailed, interactive isometric drawings that explain a technical idea as a real
 
 ## Seen
 
-- [Anatomy](https://github.com/wheresryan22/anatomy), shown in @ox8erlin (Berlin)'s reel "Just comment 'anatomy' and I'll send it over" (2026-10-13, around 0:06): https://www.instagram.com/reel/DebfVQahw30/
-- [Anatomy](https://github.com/wheresryan22/anatomy) (now about 31k stars), shown as skill 2 of 7 in @artem.novitckii (artem novitckii)'s reel "Comment “ANIMATE” and I’ll send you all 7 skills + the install steps for each" (2026-12-08, around 0:16): fusion reactor, steel foundry, jet engine and a message queue as white isometric figures, and a tall cutaway of a glowing blue reactor core: https://www.instagram.com/p/DgswaiZB3As/
+- [Anatomy](https://github.com/wheresryan22/anatomy), shown in @ox8erlin (Berlin)'s reel "Anatomy, a skill that makes isometric animations" (2026-10-13, around 0:06): https://www.instagram.com/reel/DebfVQahw30/
+- [Anatomy](https://github.com/wheresryan22/anatomy) (now about 31k stars), shown as skill 2 of 7 in @artem.novitckii (Artem Novitckii)'s reel "7 niche Claude skills that turn one sentence into a 3D animation" (2026-12-08, around 0:16): fusion reactor, steel foundry, jet engine and a message queue as white isometric figures, and a tall cutaway of a glowing blue reactor core: https://www.instagram.com/p/DgswaiZB3As/

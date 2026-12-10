@@ -21,5 +21,5 @@ A quick logo animation, a little swipe, and the hero fades in. Super simple.
 
 ## Seen
 
-- [ICOMAT](https://www.icomat.co.uk/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:15): https://www.instagram.com/reel/DggLclwKmJR/
-- [ICOMAT](https://www.icomat.co.uk/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:17; a second post of the same seven sites, captioned "If your AI keeps giving you the same hero section"): https://www.instagram.com/p/DggL9gwqxbW/
+- [ICOMAT](https://www.icomat.co.uk/), shown in @kopp (Kopp)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:15): https://www.instagram.com/reel/DggLclwKmJR/
+- [ICOMAT](https://www.icomat.co.uk/), shown in @kopp (Kopp)'s reel "If your AI keeps giving you the same hero section" (2026-12-03, around 0:17; a second post of the same seven sites): https://www.instagram.com/p/DggL9gwqxbW/

@@ -30,4 +30,4 @@ His summary: "Make your page feel like a real object." Each stack mixes a surfac
 
 ## Seen
 
-- Three demo pages (Harmattan, Bokudō, Sval; built for the reel, no live URLs), shown in @charles.unemployed (Charles Liu)'s reel "the scroll one took me way too long" (2026-12-06, around 0:00): https://www.instagram.com/p/DgnSFKdxbBO/
+- Three demo pages (Harmattan, Bokudō, Sval; built for the reel, no live URLs), shown in @charles.unemployed (Charles Liu)'s reel "Make your page feel like a real object" (2026-12-06, around 0:00): https://www.instagram.com/p/DgnSFKdxbBO/

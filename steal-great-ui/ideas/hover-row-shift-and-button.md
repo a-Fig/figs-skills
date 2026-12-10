@@ -21,4 +21,4 @@ On a black page, hovering a service lifts it onto a dark grey panel, nudges the 
 
 ## Seen
 
-- [Kaleida](https://kaleida.com/), shown in @kopp (Kopp, web designer)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:47): https://www.instagram.com/p/DgdsqAfKSs0/ (kaleida.com sits behind a bot check, so the URL comes from the logo in the video and search results, not a page load.)
+- [Kaleida](https://kaleida.com/), shown in @kopp (Kopp)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:47): https://www.instagram.com/p/DgdsqAfKSs0/ (kaleida.com sits behind a bot check, so the URL comes from the logo in the video and search results, not a page load.)

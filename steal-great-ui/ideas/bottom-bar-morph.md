@@ -21,4 +21,4 @@ The nav lives as a small bar at the bottom of the screen and grows up into the m
 
 ## Seen
 
-- analytics product ("Dive into detailed analytics...") (URL not found yet), shown in @kopp (Kopp, web designer)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:31): https://www.instagram.com/reel/DgbTe9aIbU8/
+- analytics product ("Dive into detailed analytics...") (URL not found yet), shown in @kopp (Kopp)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:31): https://www.instagram.com/reel/DgbTe9aIbU8/

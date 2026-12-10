@@ -21,4 +21,4 @@ Above a white footer with a giant "Zenarate" wordmark, the page fades into a blu
 
 ## Seen
 
-- [Zenarate](https://www.zenarate.com/), shown in @kopp (Kopp, web designer)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:16): https://www.instagram.com/p/DgtEFA2ItQ-/
+- [Zenarate](https://www.zenarate.com/), shown in @kopp (Kopp)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:16): https://www.instagram.com/p/DgtEFA2ItQ-/

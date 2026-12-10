@@ -21,4 +21,4 @@ A small, free JavaScript animation library that moves anything: CSS, SVG, DOM at
 
 ## Seen
 
-- [Anime.js](https://animejs.com), shown in @bendoescareer's reel "Five websites every vibe coder should know :)" (2026-11-25, around 0:25): https://www.instagram.com/p/DgKmsp3xCkv/
+- [Anime.js](https://animejs.com), shown in @bendoescareer's reel "Five websites every vibe coder should know" (2026-11-25, around 0:25): https://www.instagram.com/p/DgKmsp3xCkv/

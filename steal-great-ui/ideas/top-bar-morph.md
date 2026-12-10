@@ -21,4 +21,4 @@ The header bar itself grows down into the menu with a small bounce.
 
 ## Seen
 
-- [Memo ("Say hello to Memo")](https://www.sunday.ai/) (Sunday Robotics, maker of Memo), shown in @kopp (Kopp, web designer)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:13): https://www.instagram.com/reel/DgbTe9aIbU8/
+- [Memo ("Say hello to Memo")](https://www.sunday.ai/) (Sunday Robotics, maker of Memo), shown in @kopp (Kopp)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:13): https://www.instagram.com/reel/DgbTe9aIbU8/

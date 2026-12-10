@@ -23,4 +23,4 @@ An inquiry form written as one sentence with blanks, like an English-class works
 
 ## Seen
 
-- Overland Projects redesign concept (URL not found yet), shown in @ellydoesdesign (Elly)'s reel "Dear Founders" ep. 1, a redesign concept for @overlandprojects (2026-11-24, around 0:00): https://www.instagram.com/reel/DgIqjzUu3dX/
+- Overland Projects redesign concept (URL not found yet), shown in @ellydoesdesign (Elly)'s reel "Dear Founders ep. 1: a redesign concept for @overlandprojects" (2026-11-24, around 0:00): https://www.instagram.com/reel/DgIqjzUu3dX/

@@ -21,4 +21,4 @@ The menu drops from the top in several layers of color, one after another, befor
 
 ## Seen
 
-- [Joby](https://www.jobyaviation.com/), shown in @kopp (Kopp, web designer)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:18): https://www.instagram.com/reel/DgbTe9aIbU8/
+- [Joby](https://www.jobyaviation.com/), shown in @kopp (Kopp)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:18): https://www.instagram.com/reel/DgbTe9aIbU8/

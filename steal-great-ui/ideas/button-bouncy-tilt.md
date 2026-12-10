@@ -21,4 +21,4 @@ A blocky blue "MEER OVER ONS" button with a square arrow on its left; on hover t
 
 ## Seen
 
-- [Extrafazant](https://www.extrafazant.nl/), shown in @kopp (Kopp, web designer)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:08): https://www.instagram.com/p/Dgi0rGOIn31/
+- [Extrafazant](https://www.extrafazant.nl/), shown in @kopp (Kopp)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:08): https://www.instagram.com/p/Dgi0rGOIn31/

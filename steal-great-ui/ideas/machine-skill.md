@@ -21,4 +21,4 @@ A free Claude Code skill: describe a machine in one line and get a photoreal, cu
 
 ## Seen
 
-- [Machine Skill](https://github.com/AirsupHQ/machine-skill), named as the bonus in @artem.novitckii (artem novitckii)'s reel "Comment “ANIMATE” and I’ll send you all 7 skills + the install steps for each" (2026-12-08, caption only): https://www.instagram.com/p/DgswaiZB3As/
+- [Machine Skill](https://github.com/AirsupHQ/machine-skill), named as the bonus in @artem.novitckii (Artem Novitckii)'s reel "7 niche Claude skills that turn one sentence into a 3D animation" (2026-12-08, caption only): https://www.instagram.com/p/DgswaiZB3As/

@@ -21,4 +21,4 @@ A pale green footer with a dark green block whose top edge is cut into steps, li
 
 ## Seen
 
-- [Virú](https://virugroup.com/) (viru.com.pe redirects there), shown in @kopp (Kopp, web designer)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:50): https://www.instagram.com/p/DgtEFA2ItQ-/
+- [Virú](https://virugroup.com/) (viru.com.pe redirects there), shown in @kopp (Kopp)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:50): https://www.instagram.com/p/DgtEFA2ItQ-/

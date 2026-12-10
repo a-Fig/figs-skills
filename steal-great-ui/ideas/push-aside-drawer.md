@@ -21,4 +21,4 @@ The menu slides in from the right and pushes the whole website over, as if it ha
 
 ## Seen
 
-- site with dark map imagery ("...vasions move fast") (URL not found yet), shown in @kopp (Kopp, web designer)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:24): https://www.instagram.com/reel/DgbTe9aIbU8/
+- site with dark map imagery ("...vasions move fast") (URL not found yet), shown in @kopp (Kopp)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:24): https://www.instagram.com/reel/DgbTe9aIbU8/

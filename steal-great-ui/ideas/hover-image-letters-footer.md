@@ -21,4 +21,4 @@ The footer is a giant "HABITAT" in heavy dark green; hover a letter and it's rep
 
 ## Seen
 
-- [Agency Habitat](https://agencyhabitat.com/), shown in @kopp (Kopp, web designer)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:59): https://www.instagram.com/p/DgtEFA2ItQ-/
+- [Agency Habitat](https://agencyhabitat.com/), shown in @kopp (Kopp)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:59): https://www.instagram.com/p/DgtEFA2ItQ-/

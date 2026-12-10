@@ -21,4 +21,4 @@ Huge blue "01, 02, 03" sit in grey blocks that step across the page like a stair
 
 ## Seen
 
-- [Vooban](https://vooban.com/), shown in @kopp (Kopp, web designer)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:21): https://www.instagram.com/p/DgdsqAfKSs0/
+- [Vooban](https://vooban.com/), shown in @kopp (Kopp)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:21): https://www.instagram.com/p/DgdsqAfKSs0/

@@ -21,4 +21,4 @@ Open-source React sections, dashboards and full templates with a polished, cinem
 
 ## Seen
 
-- [Watermelon UI](https://ui.watermelon.sh), shown in @bendoescareer's reel "Five websites every vibe coder should know :)" (2026-11-25, around 0:12): https://www.instagram.com/p/DgKmsp3xCkv/
+- [Watermelon UI](https://ui.watermelon.sh), shown in @bendoescareer's reel "Five websites every vibe coder should know" (2026-11-25, around 0:12): https://www.instagram.com/p/DgKmsp3xCkv/

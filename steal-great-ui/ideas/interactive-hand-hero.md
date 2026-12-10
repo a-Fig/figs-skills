@@ -23,4 +23,4 @@ The whole site is built around one big animated 3D hand: you tap and hold to mak
 ## Seen
 
 - [Zero](https://why.zero.university/), shown in @bendoescareer's reel "Which website design effect is your favourite?" (2026-12-02, around 0:11): https://www.instagram.com/p/DgdJBP9xrmX/
-- [Zero](https://why.zero.university/), shown in @bendoescareer's reel "All websites are in my bio :)" ("EPIC website effects": dynamic hand) (2026-12-09, around 0:07): https://www.instagram.com/p/Dgt1cI2tKok/
+- [Zero](https://why.zero.university/), shown in @bendoescareer's reel "EPIC website effects" (as "dynamic hand") (2026-12-09, around 0:07): https://www.instagram.com/p/Dgt1cI2tKok/

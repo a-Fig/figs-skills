@@ -22,5 +22,5 @@ A library of about 4,000 sections and animations from well-made websites, with a
 
 ## Seen
 
-- [Details](https://details.so), shown in @kopp (Kopp)'s reel "Comment 'MCP' and I'll send you my full guide on how to do this." (2026-12-06, around 0:17): https://www.instagram.com/p/Dgn5tBYK3PA/
-- [details.so](https://details.so), shown in @hugomxnning (Hugo Manning)'s reel "Comment SITES and I'll send you the doc with every link" (2026-11-21, around 0:36): https://www.instagram.com/p/Df--4CtAgrf/
+- [Details](https://details.so), shown in @kopp (Kopp)'s reel "Designers aren't reinventing the wheel" (2026-12-06, around 0:17): https://www.instagram.com/p/Dgn5tBYK3PA/
+- [details.so](https://details.so), shown in @hugomxnning (Hugo Manning)'s reel "The best inspiration sites I've found in six months" (2026-11-21, around 0:36): https://www.instagram.com/p/Df--4CtAgrf/

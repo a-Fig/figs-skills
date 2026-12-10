@@ -21,4 +21,4 @@ Under a huge "SERVICES" heading, each row starts folded flat like a closed paper
 
 ## Seen
 
-- [Graphic Hunters](https://www.graphichunters.com/), shown in @kopp (Kopp, web designer)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:06): https://www.instagram.com/p/DgdsqAfKSs0/
+- [Graphic Hunters](https://www.graphichunters.com/), shown in @kopp (Kopp)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:06): https://www.instagram.com/p/DgdsqAfKSs0/

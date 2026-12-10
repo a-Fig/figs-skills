@@ -21,4 +21,4 @@ added: 2026-12-09
 
 ## Seen
 
-- [Griflan](https://griflan.com/), shown in @kopp (Kopp, web designer)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 1:06): https://www.instagram.com/p/DgdsqAfKSs0/
+- [Griflan](https://griflan.com/), shown in @kopp (Kopp)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 1:06): https://www.instagram.com/p/DgdsqAfKSs0/

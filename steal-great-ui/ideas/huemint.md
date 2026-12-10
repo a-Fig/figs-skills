@@ -21,4 +21,4 @@ A palette generator that shows each palette applied to a real-looking website, l
 
 ## Seen
 
-- [Huemint](https://huemint.com), shown in @ellydoesdesign (Elly)'s reel "Gonna only use Christmas songs in all my videos for the rest of 2026 :)" (2026-12-08, around 0:34): https://www.instagram.com/p/DgqszTNOySb/
+- [Huemint](https://huemint.com), shown in @ellydoesdesign (Elly)'s reel "Three website tools to give a try" (2026-12-08, around 0:34): https://www.instagram.com/p/DgqszTNOySb/

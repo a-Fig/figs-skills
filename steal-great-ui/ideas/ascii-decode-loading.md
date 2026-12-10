@@ -21,4 +21,4 @@ Instead of grey skeleton boxes, content loads as a grid of ASCII characters that
 
 ## Seen
 
-- [ascii-reveal](https://github.com/quanhoangindex/ascii-reveal) v0.3, shown in @quanhoang.ux (Quan Hoang, its author)'s reel "As I promised, the ascii-reveal new version is published" (2026-10-23, around 0:01): https://www.instagram.com/reel/De2OoUexGU_/
+- [ascii-reveal](https://github.com/quanhoangindex/ascii-reveal) v0.3, shown in @quanhoang.ux (Quan Hoang)'s reel "The new version of ascii-reveal" (2026-10-23, around 0:01): https://www.instagram.com/reel/De2OoUexGU_/

@@ -21,4 +21,4 @@ The homepage is an endless wall of project photos; you grab it and throw it in a
 
 ## Seen
 
-- [garcy.studio](https://www.garcy.studio/), shown in @bendoescareer's reel "All websites are in my bio :)" ("EPIC website effects": infinite gallery) (2026-12-09, around 0:10): https://www.instagram.com/p/Dgt1cI2tKok/
+- [garcy.studio](https://www.garcy.studio/), shown in @bendoescareer's reel "EPIC website effects" (as "infinite gallery") (2026-12-09, around 0:10): https://www.instagram.com/p/Dgt1cI2tKok/

@@ -21,4 +21,4 @@ An upload box whose background is a faint grid of dots. Drag a file over it and 
 
 ## Seen
 
-- [Bencho](https://bencho.dev), shown in @pierredelcourr (Pierre)'s reel "Save these components for your next project." (2026-12-04, around 0:00): https://www.instagram.com/p/Dghu02nIVbv/
+- [Bencho](https://bencho.dev), shown in @pierredelcourr (Pierre)'s reel "The most underrated component library" (2026-12-04, around 0:00): https://www.instagram.com/p/Dghu02nIVbv/
