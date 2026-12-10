@@ -117,7 +117,11 @@ this step; it's the important part, not a formality.
 4. **Collect the best ideas.** For each reference, note the one or two things it does
    unusually well: "Linear's dense rows with hover actions", "Stripe's one-column checkout
    with inline validation", "the cursor is a lens onto a second layer". Show the user a few
-   concrete directions, each saying which ideas it draws on, before you build.
+   concrete directions, each saying which ideas it draws on, before you build. The best way
+   to show them is pictures, not descriptions: [idea-board.md](idea-board.md) is a technique
+   for that. You gather images of what you'd adapt (frames from this library, catalogue
+   screens, live sites, the web), put them on one page with a line each on what you'd take,
+   offer variations of one or combinations of two or three, and let the user pick.
 5. **Combine and steal.** Build from the strongest ideas rather than averaging them. If your
    result looks worse than the references, go back and look again.
 
