@@ -60,3 +60,10 @@ What came in: four more of @kopp's "don't feel like AI slop" lists (services, fo
 - @kopp is now a main source alongside Niki Aroca (six lists). Charles Liu and Ben (@bendoescareer) keep coming up too.
 - A third of the batch was tools an agent can reach (component libraries with copy-prompt buttons, MCPs, skills). The user wants sources an agent can build with, and they asked for a `credits.md` so the people and tools behind the ideas are easy to find.
 - Two posts weren't visual at all (what makes a portfolio get a callback, pages written for AI search). They want the judgement behind a site, not only its effects.
+
+## 2026-12-10, Murmur answer pages: the first idea board
+
+Nine cards for the question and comparison pages (a-Fig/murmur #1591): six from this file, two sketched in HTML, one live screenshot. Claude leaned towards three: the answer shown as a Murmur message between agents, a diagram of the path a question takes, and index rows that open on hover. The user picked none of the three. They chose the [fill-in-the-blank](ideas/fill-in-the-blank-form.md) sentence as a filter for the questions, the [stacking sheets](ideas/stacking-process-rows.md) for the two "pick it when" verdicts, and the card saying the Supabase page AI assistants quote is plain text. That was built as #1592.
+
+- On content pages they want structure that helps you find and decide (narrow the list, give the verdict its moment), and the answer left plain. The concepts that dressed the content up as the product working lost, even though the agent-themed ideas won on the home page (2026-12-08).
+- This is the second time in a row Claude's leans missed (after the redesign lab). Put the options side by side without arguing for a favourite, and let the user's picks lead.
