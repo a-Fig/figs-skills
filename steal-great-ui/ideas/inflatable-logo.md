@@ -15,7 +15,7 @@ A small "X2" inflates like a balloon until it fills the screen and you can see t
 
 **Why it works.** A flat logo becomes a physical thing, which is a memorable way to open and says "we make things with a lot of care". The one acid colour against beige keeps it from reading as a plain 3D render.
 
-**Where it fits.** Design studios, fashion, playful consumer brands. A sibling of [Liquid chrome logo](liquid-chrome-logo.md): both turn a flat mark into a material.
+**Where it fits.** Design studios, fashion, playful consumer brands. A sibling of [Liquid chrome logo](liquid-chrome-logo.md): both turn a flat mark into a material. The print version of the look has a name, "inflatable type" (not "bubble letters"), in [the poster style vocabulary](graphic-design-style-vocabulary.md); use that name when asking an image model for a still or a texture to start from.
 
 **Building it.** Model the letters as inflated meshes in Blender (cloth or pressure simulation, or sculpt puffs and creases) and render a short loop; a pre-rendered video or image sequence scrubbed on load or scroll is far cheaper than live 3D. For live, three.js with a displacement and normal map from a quilted texture, animating scale and a "puffiness" displacement amount.
 

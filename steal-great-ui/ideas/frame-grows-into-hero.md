@@ -22,3 +22,4 @@ After a short logo animation, a small frame in the middle of a dark screen grows
 ## Seen
 
 - [CoMinVi](https://www.cominvi.com.mx/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:03): https://www.instagram.com/reel/DggLclwKmJR/
+- [CoMinVi](https://www.cominvi.com.mx/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:42; a second post of the same seven sites, captioned "If your AI keeps giving you the same hero section"): https://www.instagram.com/p/DggL9gwqxbW/

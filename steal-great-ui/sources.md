@@ -2,6 +2,205 @@
 
 Every link that came in, newest first, and what was filed from it. Check here before taking a link in twice.
 
+## https://www.instagram.com/p/Dgt1cI2tKok/
+
+@bendoescareer, "All websites are in my bio :)", posted 2026-12-09. Shared 2026-12-09.
+
+- [A hand you interact with runs the site](ideas/interactive-hand-hero.md)
+- [Infinite wall of work you drag in any direction](ideas/infinite-drag-canvas.md)
+- [Zero-gravity portfolio](ideas/zero-gravity-portfolio.md)
+- [Objects in a 3D scene are the buttons](ideas/clickable-3d-scene.md)
+- [Photo spiral](ideas/photo-spiral.md)
+- [Object made of particles](ideas/particle-object.md)
+
+## https://www.instagram.com/p/DgutYzAoixH/
+
+@niki.aroca (Niki Aroca), "Golden color ratio. Save for next time", posted 2026-12-09. Shared 2026-12-09.
+
+- [Four-color palette from one color, by the golden ratio](ideas/golden-ratio-palette.md)
+
+## https://www.instagram.com/p/DguA0CJTWhl/
+
+@keith.s.uy (Keith Uy | Claude Code & AI), "Supabase comes up almost every time you ask ChatGPT what backend to use. The reason is boring: they wrote a page for almost every...", posted 2026-12-09. Shared 2026-12-09.
+
+- [One page per customer question, for AI search](ideas/answer-pages-for-ai-search.md)
+
+## https://www.instagram.com/p/DgtEFA2ItQ-/
+
+@kopp (Kopp | Webdesigner), "Comment “FOOTER” and I’ll send you the whole collection.", posted 2026-12-08. Shared 2026-12-09.
+
+- [Frosted glass footer over a shrinking CTA](ideas/frosted-glass-footer.md)
+- [Background reveal footer](ideas/background-reveal-footer.md)
+- [Footer wordmark whose letters stretch](ideas/stretching-letters-footer.md)
+- [Footer that comes out from under the product, in its color](ideas/parallax-footer-reveal.md)
+- [Huge logo half hidden behind a blurring footer](ideas/blurred-logo-footer.md)
+- [Staircase footer](ideas/staircase-footer.md)
+- [Footer wordmark whose letters turn into photos](ideas/hover-image-letters-footer.md)
+
+## https://www.instagram.com/reel/Dgsr5lJhstl/
+
+@niki.aroca (Niki Aroca), "Save these for next time!", posted 2026-12-08. Shared 2026-12-09.
+
+- [Ten poster styles to ask for by name](ideas/graphic-design-style-vocabulary.md)
+- [Inflatable logo](ideas/inflatable-logo.md)
+
+## https://www.instagram.com/p/DgqszTNOySb/
+
+@ellydoesdesign (Elly• °:. *₊ ° . ☆), "Gonna only use Christmas songs in all my videos for the rest of 2026 :)", posted 2026-12-08. Shared 2026-12-09.
+
+- [Design Spells, small details with personality](ideas/design-spells.md)
+- [Huemint, palettes judged on a mockup](ideas/huemint.md)
+- [Work shown in moving device mockups](ideas/animated-device-mockups.md)
+
+## https://www.instagram.com/p/DgswaiZB3As/
+
+@artem.novitckii (artem novitckii), "Comment “ANIMATE” and I’ll send you all 7 skills + the install steps for each.", posted 2026-12-08. Shared 2026-12-09.
+
+- [Teardown, machines you can take apart](ideas/teardown-skill.md)
+- [Machine Skill, photoreal machines on real physics](ideas/machine-skill.md)
+- [Factory, a miniature production line you can run](ideas/factory-skill.md)
+- [SeeCode, diagrams that animate and export](ideas/seecode-animated-diagrams.md)
+- [Anima, science figures with a source on every number](ideas/anima-biology-figures.md)
+- [Hand-drawn charts you can play](ideas/tinycharts-hand-drawn-charts.md)
+- [Isometric figures that explain how things work](ideas/isometric-explainer-figures.md)
+
+## https://www.instagram.com/p/DgsgDJgAc28/
+
+@alextsoi_ai (Alex Tsoi | AI with Alex), "comment "LOGO" for the link to the skill", posted 2026-12-08. Shared 2026-12-09.
+
+- [Logo Design Skill, three options then a brand kit](ideas/logo-design-skill.md)
+
+## https://www.instagram.com/reel/DgqLCtXhimk/
+
+@charles.unemployed (Charles Liu), "which one would you put on your wall? 🖼️", posted 2026-12-07. Shared 2026-12-09.
+
+- [Subject from one world, material from another](ideas/subject-plus-material-poster.md)
+
+## https://www.instagram.com/p/DgnSFKdxbBO/
+
+@charles.unemployed (Charles Liu), "the scroll one took me way too long 📜", posted 2026-12-06. Shared 2026-12-09.
+
+- [Stack two or three effects until the page feels like an object](ideas/stacked-shader-scenes.md)
+- [Brush stroke that paints itself across the hero](ideas/brush-stroke-paints-itself.md)
+- [Grainy moving gradient](ideas/grainy-shader-gradient.md)
+- [Shader effects on real HTML (ASCII, dither, shatter)](ideas/shaders-on-real-html.md)
+
+## https://www.instagram.com/p/Dgn9RlnIP5r/
+
+@niki.aroca (Niki Aroca), "How to use Pantones color of the year", posted 2026-12-06. Shared 2026-12-09.
+
+- [Two quiet colors, one loud accent](ideas/complementary-accent.md)
+
+## https://www.instagram.com/p/Dgn5tBYK3PA/
+
+@kopp (Kopp | Webdesigner), "Comment “MCP” and I’ll send you my full guide on how to do this.", posted 2026-12-06. Shared 2026-12-09.
+
+- [Details, a reference library your agent can remix](ideas/details-so.md)
+
+## https://www.instagram.com/p/Dgi0rGOIn31/
+
+@kopp (Kopp | Webdesigner), "Comment “BUTTON” and I’ll send you all of the links.", posted 2026-12-04. Shared 2026-12-09.
+
+- [Arrow that pulls away like a drop of liquid](ideas/button-liquid-arrow.md)
+- [Bouncy button whose label tilts](ideas/button-bouncy-tilt.md)
+- [Fast-forward fill button](ideas/button-fast-forward-fill.md)
+- [Icon that swaps sides on hover](ideas/button-icon-swaps-sides.md)
+- [Button that fills through a pixel grid](ideas/button-pixel-dissolve.md)
+- [Arrow circle that docks into the button](ideas/button-arrow-circle-dock.md)
+- [Viewfinder corners that open on hover](ideas/button-viewfinder-corners.md)
+- [Label rolls over while the button changes color](ideas/button-text-rollover.md)
+
+## https://www.instagram.com/p/Dghu02nIVbv/
+
+@pierredelcourr (Pierre), "Save these components for your next project.", posted 2026-12-04. Shared 2026-12-09.
+
+- [Bencho, micro-interactions filtered by gesture](ideas/bencho.md)
+- [Dot-matrix file drop zone](ideas/dot-matrix-drop-zone.md)
+
+## https://www.instagram.com/p/DggL9gwqxbW/
+
+@kopp (Kopp | Webdesigner), "Comment “HERO” and I’ll send you all of the links.", posted 2026-12-03. Shared 2026-12-09.
+
+- [Logo letters assemble, then lift](ideas/logo-assemble-reveal.md)
+- [Logo, swipe, fade](ideas/swipe-fade-hero.md)
+- [Loader slides up to giant type](ideas/loader-to-giant-type.md)
+- [Hero that shrinks as you scroll](ideas/shrinking-hero.md)
+- [Small frame grows into the hero](ideas/frame-grows-into-hero.md)
+- [Video inside an abstract shape](ideas/video-in-abstract-shape.md)
+- [Circular hero reveal](ideas/circular-hero-reveal.md)
+
+## https://www.instagram.com/p/DgdJBP9xrmX/
+
+@bendoescareer, "Which website design effect is your favourite?", posted 2026-12-02. Shared 2026-12-09.
+
+- [White plaster relief that rises under the cursor](ideas/plaster-relief-cursor.md)
+- [Scroll zooms you through rooms, one product per room](ideas/room-by-room-zoom-gallery.md)
+- [A hand you interact with runs the site](ideas/interactive-hand-hero.md)
+- [Ripple transition between full-screen videos](ideas/ink-ripple-video-transition.md)
+- [The whole site inside a retro TV, projects as tapes](ideas/retro-tv-site-frame.md)
+- [Cursor X-ray reveal](ideas/cursor-xray-reveal.md)
+
+## https://www.instagram.com/p/DgdsqAfKSs0/
+
+@kopp (Kopp | Webdesigner), "Comment “LIST” and I’ll send you all of the links.", posted 2026-12-02. Shared 2026-12-09.
+
+- [Service rows that unfold as you scroll](ideas/unfolding-service-rows.md)
+- [Section slides in at an angle, rows scale into place](ideas/tilted-section-scaling-rows.md)
+- [Staggered rows with oversized numbers](ideas/staggered-number-rows.md)
+- [Process rows that stack over each other](ideas/stacking-process-rows.md)
+- [Project rows that open up with parallax](ideas/expanding-project-rows.md)
+- [Row inverts to black and shows a hidden photo](ideas/hover-row-inverts-to-image.md)
+- [Service row that shifts and grows a button on hover](ideas/hover-row-shift-and-button.md)
+- [List with a photo that follows the cursor](ideas/cursor-image-reveal-list.md)
+- [Collapsed service rows that open on hover](ideas/hover-accordion-service-rows.md)
+- [Project row whose thumbnails grow and multiply on hover](ideas/hover-row-gallery-grows.md)
+
+## https://www.instagram.com/p/DgZBT-vR2WE/
+
+@nuhushaik (Nuhu Shaik), "Comment DESIGN and I’ll send you a free guide 🫱🏼‍🫲🏽👀", posted 2026-12-01. Shared 2026-12-09.
+
+- [Antialgorithm, step away from the average pick](ideas/antialgorithm-skill.md)
+
+## https://www.instagram.com/p/DgKmsp3xCkv/
+
+@bendoescareer, "Five websites every vibe coder should know :)", posted 2026-11-25. Shared 2026-12-09.
+
+- [React Bits, animated components to copy](ideas/react-bits.md)
+- [Watermelon UI, free landing sections and templates](ideas/watermelon-ui.md)
+- [Kokonut UI, cards and buttons with a twist](ideas/kokonut-ui.md)
+- [Apache ECharts, charts that move](ideas/apache-echarts.md)
+- [Anime.js, an animation engine](ideas/anime-js.md)
+
+## https://www.instagram.com/p/DgBPH9DEfsP/
+
+@hugomxnning (Hugo Manning | Learn AI with Hugo), "Comment INSPO and I'll send you all 20 plus my entire website inspiration doc", posted 2026-11-21. Shared 2026-12-09.
+
+- [20 UI details to ask for by name](ideas/ui-detail-vocabulary.md)
+- [Grainy moving gradient](ideas/grainy-shader-gradient.md)
+
+## https://www.instagram.com/p/DgA1lE8xWcG/
+
+@charles.unemployed (Charles Liu), "60/30/10 works on landing pages too 📐", posted 2026-11-21. Shared 2026-12-09.
+
+- [60/30/10 color split](ideas/color-60-30-10.md)
+- [Two quiet colors, one loud accent](ideas/complementary-accent.md)
+
+## https://www.instagram.com/p/Df--4CtAgrf/
+
+@hugomxnning (Hugo Manning | Learn AI with Hugo), "Comment SITES and I'll send you the doc with every link 👇", posted 2026-11-21. Shared 2026-12-09.
+
+- [Inspiration sites, sorted by what you need](ideas/inspiration-sites-by-need.md)
+- [UI SFX, free interface sounds](ideas/ui-sfx.md)
+- [Bencho, micro-interactions filtered by gesture](ideas/bencho.md)
+- [Details, a reference library your agent can remix](ideas/details-so.md)
+
+## https://www.instagram.com/p/DfkaW_qSQi-/
+
+@itsdesignertom (Tommy Geoco), "You asked us to review your portfolios, so we dig into a couple each live stream.", posted 2026-11-10. Shared 2026-12-09.
+
+- [A portfolio that would get a callback](ideas/portfolio-callback-review.md)
+- [Social links that preview where they go](ideas/social-link-hover-preview.md)
+
 ## https://www.instagram.com/reel/DgkeXDjoEe9/
 
 @niki.aroca (Niki Aroca), "Try these on your next hero section. Comment "HERO" and I'll send you all 7 of these.", posted 2026-12-05. Shared 2026-12-06.

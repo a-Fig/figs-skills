@@ -7,7 +7,7 @@ added: 2026-12-06
 
 # Two quiet colors, one loud accent
 
-Build the page from two colors that belong together, then add one loud accent, used only on the hero subject and the main button. Picking it from straight across the color wheel is the surest way to make the page glow. Two creators have posted this same trick in seven reels since late October.
+Build the page from two colors that belong together, then add one loud accent, used only on the hero subject and the main button. Picking it from straight across the color wheel is the surest way to make the page glow. Two creators have posted this same trick in nine reels since late October.
 
 ![before and after, three times](../media/complementary-accent-1.jpg)
 ![the three palettes](../media/complementary-accent-2.jpg)
@@ -23,8 +23,12 @@ Build the page from two colors that belong together, then add one loud accent, u
 ![its Pantone cards](../media/complementary-accent-12.jpg)
 ![Niki's product-photography reel, before and after](../media/complementary-accent-13.jpg)
 ![its palettes](../media/complementary-accent-14.jpg)
+![Charles's 60/30/10 reel, before and after](../media/complementary-accent-15.jpg)
+![its palettes](../media/complementary-accent-16.jpg)
+![Niki's Aqua Splash pairings](../media/complementary-accent-17.jpg)
+![the posters they come from](../media/complementary-accent-18.jpg)
 
-**What it is.** Pages and brand imagery, each shown before and after one color is added: 21 palettes in all, three from Charles Liu and eighteen from six reels by Niki Aroca.
+**What it is.** Pages and brand imagery, each shown before and after one color is added: 24 palettes in all, six from two reels by Charles Liu and eighteen from six reels by Niki Aroca, plus four Aqua Splash pairings.
 Charles Liu:
 
 | Page | Base pair | Accent | Before → after |
@@ -32,6 +36,11 @@ Charles Liu:
 | Aquarium ("Drift with the jellies") | Deep Sea Blue `#012438`, Foam White `#DBF4FC` | Sunset Orange `#F16F1B` | ghostly → the jellyfish glows |
 | Murano glass ("Blown in Murano") | Rose Marble `#DCA997`, Oxblood `#5C1310` | Jade Green `#23B781` | nice but boring glass → looks expensive |
 | Lemonade can ("ZESTY") | Lemon Yellow `#FCDA25`, Charcoal `#2A272C` | Electric Lavender `#954BF6` | already loud → the can pops |
+| Jazz club ("Late Sets", Basement Seven) | Cream Paper `#F8DBC1`, Riso Teal `#1D646C` | Fluorescent Pink `#EA4F88` | very indie → now it's a gig poster |
+| Pottery studio ("Fired twice", Atelier Rue) | Raw Clay `#D0BCAC`, Iron Brown `#461C0C` | Turquoise `#269991` | earthy but very dull → now you want to make one |
+| Gymnastics final ("Ribbon Finals", Ritmo Lisboa) | Petrol Blue `#002D37`, Ivory `#FEF0DD` | Saffron Gold `#F7A724` | graceful but quiet → "deserves a standing ovation" |
+
+The last three come from his 60/30/10 reel, which ends by naming the shares: 60% background, 30% secondary, 10% accent. That half of the idea has its own note, [60/30/10 color split](color-60-30-10.md). Its labels match the swatch pixels (within about 15 units per channel on the pink, a few elsewhere).
 
 Niki Aroca, reels from 2026-10-30 to 2026-11-03:
 
@@ -80,7 +89,18 @@ Niki Aroca, product photography instead of pages (2026-11-21):
 
 In each case the accent goes on the hero subject (the jellyfish, the vase and its colored light on the marble, the can, the blurred runner, the photos' backdrops) plus the call to action, and nowhere else. Niki's accents aren't all strict complements (orange with lime, blue with pink), so the core rule is two quiet colors and one loud one; the color wheel is how to pick the loud one when unsure. In Niki's words: "Two quiet colors and one loud make the whole design feel intentional," and "You don't need more colors. You just need one color that surprises people." Note the surprise: the accent works best when it's a color the base pair wouldn't predict.
 
-Two more of Niki's lines. "The first two colors set the mood. The accent gives it personality": the pair decides how the page feels, the accent decides what it's remembered for. And "now you know exactly where to click": on the soda page the yellow sits on the headline word and the Shop Now button, so the accent doubles as a signpost to the call to action. The Pantone reel shows it holds when the base color is handed to you: Pantone's Color of the Year for 2027, "Aqua Splash" (announced 2026-12-01), becomes the base of two of its three pages, once with a deep navy and virtual pink, once with estate blue and limelight. The photography reel shows it isn't limited to UI: the accent can be a prop or a painted surface in the shots (copper-orange cloche and bottle, amber lenses, a chili-red car), which makes a whole brand-imagery grid read as one family.
+Two more of Niki's lines. "The first two colors set the mood. The accent gives it personality": the pair decides how the page feels, the accent decides what it's remembered for. And "now you know exactly where to click": on the soda page the yellow sits on the headline word and the Shop Now button, so the accent doubles as a signpost to the call to action. The Pantone reels show it holds when the base color is handed to you: Pantone's Color of the Year for 2027, "Aqua Splash" (announced 2026-12-01), becomes the base of two of its three pages, once with a deep navy and virtual pink, once with estate blue and limelight. A follow-up reel (2026-12-06) answers "what goes with Aqua Splash?" with four Pantone trios, each shown as a poster on the aqua:
+
+| Trio with Aqua Splash (`#89D4CF` sampled) | Poster |
+| --- | --- |
+| Navy Blazer 19-3923 `#292A3E`, Yellow Iris 11-0622 `#EBEC8F`, Red Plum 19-2025 `#731D44` | "create studio" (navy title, butter-yellow "WFH") |
+| Lemon Icing 11-0515 `#F2E9C8`, Tillandsia Purple 19-3638 `#542B71`, Orange Tiger 16-1358 `#E75C19` | "Saut Hermès" (orange type, purple rider) |
+| Papyrus 11-0107 `#F0EAD2`, Maritime Blue 19-3831 `#2A273C`, Calypso Coral 17-1744 `#E2486C` | "LOVE 520" (coral hearts) |
+| Baja Blue 18-3946 `#5F68A9`, Pink Lady 13-2806 `#EBB9D6`, Cannoli Cream 11-4302 `#EDEDE1` | "Fall in Love" (periwinkle to pink gradient) |
+
+The cards give Pantone codes and names only, so the hex values are sampled from the video and approximate. The pattern: Aqua Splash is light and cool, so each trio adds something dark (navy, ink, plum, periwinkle), something pale (cream, ivory, butter yellow) and one warm, hot color (burgundy, orange, coral, pink).
+
+The photography reel shows it isn't limited to UI: the accent can be a prop or a painted surface in the shots (copper-orange cloche and bottle, amber lenses, a chili-red car), which makes a whole brand-imagery grid read as one family.
 
 **Why it works.** Complementary colors make each other look more saturated, so a small amount of the opposite hue reads as light coming off the subject. Holding it to one or two places keeps it an accent, and tells the eye where to look. It works whatever the base mood: calm and dark, soft and luxurious, or already loud.
 
@@ -98,4 +118,6 @@ The squint test (Niki, in the photography reel): squint hard until the only colo
 - Three recolors of landing pages (an agency, a social club, a phone-support page), shown in @niki.aroca (Niki Aroca)'s reel "Use two quiet colors and let the loud color do the work" (2026-11-02, around 0:01): https://www.instagram.com/reel/DfQKpXNoQwW/
 - Three more (a soda brand, a design-assets site, an AI consultancy), shown in @niki.aroca (Niki Aroca)'s reel "The first two colors set the mood. The accent gives it personality." (2026-10-31, around 0:01): https://www.instagram.com/reel/DfKxflroHj3/
 - Pantone's Color of the Year 2027, "Aqua Splash", paired with accents on three pages (a motion studio, packaging tape, a payments platform), shown in @niki.aroca (Niki Aroca)'s reel "What do you think of pantones color of the year?" (2026-12-04, around 0:05): https://www.instagram.com/reel/DgiO1JjIq0R/
+- Three landing pages (Basement Seven, Atelier Rue, Ritmo Lisboa), each before and after the accent, ending with the 60/30/10 split, shown in @charles.unemployed (Charles Liu)'s reel "60/30/10 works on landing pages too" (2026-11-21, around 0:00-0:16). Again "comment accent" for a skill, not found: https://www.instagram.com/p/DgA1lE8xWcG/
+- Four Pantone trios to pair with Aqua Splash, each on a poster, shown in @niki.aroca (Niki Aroca)'s reel "How to use Pantones color of the year" (2026-12-06, around 0:03-0:10): https://www.instagram.com/p/Dgn9RlnIP5r/
 - Product imagery recolored with an accent (a perfume brand, sunglasses, a burger joint), plus the squint test, shown in @niki.aroca (Niki Aroca)'s reel "Which one is your favourite?" (2026-11-21, around 0:01; squint test around 0:13): https://www.instagram.com/reel/DgATmv3IwnW/

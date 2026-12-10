@@ -42,7 +42,8 @@ Changes to this file or to how the library is organised still need the user's OK
 `INDEX.md` is the map: every idea in one line, grouped by what it's for. Each idea has a note
 in `ideas/` saying what it is, why it works, where it fits and how it's built, with frame
 strips in `media/` and every place it was seen. `sources.md` logs each link that came in, so
-nothing gets taken in twice. `taste.md` is what we've learned about the user's eye: what they
+nothing gets taken in twice. `credits.md` gathers the same credit by creator, site and tool, so
+anyone can see whose work this is; update it with each batch. `taste.md` is what we've learned about the user's eye: what they
 keep sending, what they react to, what they've said they dislike. Over time that file is
 worth more than any single idea, so keep it honest and say what each note is based on.
 

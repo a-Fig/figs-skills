@@ -22,3 +22,5 @@ A slowly moving, film-grained gradient as a full-page background, designed in a 
 ## Seen
 
 - [ShaderGradient](https://shadergradient.co), shown in @charles.unemployed (Charles Liu)'s reel "10/10 niche GH libraries to unslop your AI designs (part 1)" (2026-11-19, around 0:48): https://www.instagram.com/reel/Df7mTtgxcId/
+- Harmattan demo page, grainy gradient stacked with a prism and 3D parallax, shown in @charles.unemployed (Charles Liu)'s reel "the scroll one took me way too long" (2026-12-06, around 0:00): https://www.instagram.com/p/DgnSFKdxbBO/ (see [stacked shader scenes](stacked-shader-scenes.md))
+- Named first in @hugomxnning (Hugo Manning)'s reel "20 things to make your website look less AI-made" (2026-11-21, around 0:00): https://www.instagram.com/p/DgBPH9DEfsP/ (see [20 UI details](ui-detail-vocabulary.md))

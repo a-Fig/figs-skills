@@ -40,6 +40,8 @@ A vocabulary of twenty named visual styles, each one small enough for an agent t
 
 **Where it fits.** Hero visuals, loaders, empty states, section dividers, a 404, social images. When ideating, try the same element in three or four of these styles and compare. Several are clichés on their own (glassmorphism, vaporwave, neon): use them with a reason, or combined with something from elsewhere in this file.
 
+A companion list of smaller, page-level details (grain, fluted glass, text scramble, stacking cards, UI sounds) is in [20 UI details to ask for by name](ui-detail-vocabulary.md).
+
 **Building it.** No library needed: each is a single canvas, SVG or WebGL piece an agent can write from the name. For the shader-heavy ones (fractals, metaballs, flow fields), [vgpu](vgpu.md) and [Paper Shaders](https://shaders.paper.design) are good starting points.
 
 ## Seen

@@ -22,3 +22,4 @@ The logo fills up as a progress bar, the loader slides away, and you land on typ
 ## Seen
 
 - [Better Off Studio](https://betteroff.studio/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:21): https://www.instagram.com/reel/DggLclwKmJR/
+- [Better Off Studio](https://betteroff.studio/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:24; a second post of the same seven sites, captioned "If your AI keeps giving you the same hero section"): https://www.instagram.com/p/DggL9gwqxbW/

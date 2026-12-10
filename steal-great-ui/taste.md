@@ -50,3 +50,13 @@ Four FAQ variants went up as preview links: a reading pane (list left, big answe
 
 - For a small, utilitarian part of a page, they chose the existing structure with refined motion over a new layout. The bold moves (the pane and the terminal) lost. This is one data point, and it fits "premium, not playful": craft in the details, not a concept.
 - Later the same day, after seeing it live, they reversed most of it: back to the original, keeping only the slide-open animation. Row numbers, the plus-to-minus icon, hover dimming and one-at-a-time opening all went. For a plain FAQ, the motion that survives is the one that helps reading, not added detail. Judge from the live page, not from screenshots.
+
+## 2026-12-09, a batch of 23 posts
+
+What came in: four more of @kopp's "don't feel like AI slop" lists (services, footers, heroes, buttons), effect showcases, color and poster reels, resource and component sites, Claude skills for animation, logos and escaping the average pick, plus a portfolio review and an SEO tip. Notes in this section are inferred from what was sent; there are no reactions yet.
+
+- Two posts had been sent before (the Pretext and color reels), and one hero list was a repost of seven sites already filed. The user remembers ideas, not links, so the duplicate check in `sources.md` matters.
+- The plainest parts of a page got the most attention this time: services lists, footers, buttons. Small, specific motion on a part everyone builds the same way reads as "designed". Pair this with the FAQ lesson above: in a live page, keep the motion that helps reading.
+- @kopp is now a main source alongside Niki Aroca (six lists). Charles Liu and Ben (@bendoescareer) keep coming up too.
+- A third of the batch was tools an agent can reach (component libraries with copy-prompt buttons, MCPs, skills). The user wants sources an agent can build with, and they asked for a `credits.md` so the people and tools behind the ideas are easy to find.
+- Two posts weren't visual at all (what makes a portfolio get a callback, pages written for AI search). They want the judgement behind a site, not only its effects.
