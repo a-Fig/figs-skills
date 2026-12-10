@@ -71,6 +71,12 @@ it is concretely enough to build, and why it works. Credit the creator and the s
 the site's real URL when the video hides it behind "comment X for the links", since the live
 site is the best reference there is. When you can't find it, say so in the note.
 
+A format that has kept credit easy to scan: the creator as `@handle (Name)`, with the plain
+name and no taglines or emoji, and each reel under one short title in straight double quotes,
+the same in `sources.md`, `credits.md` and every `## Seen` line. The on-screen title or the
+caption's real hook makes a better title than its "comment X for the links" line. Use it when
+it fits; clarity matters more than matching it exactly.
+
 Tools and libraries are the same, with one condition from the user: a tool goes in as
 something to build with only if you can find it and it's free to use (check the license and
 pricing). Otherwise file the idea on its own, and keep the tool only as a reference to

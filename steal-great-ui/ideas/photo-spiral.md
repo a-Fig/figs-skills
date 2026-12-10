@@ -25,4 +25,4 @@ A darker, heavier version: a twisted glass spine overgrown with flowers runs dow
 ## Seen
 
 - Framer-built portfolio (URL not found yet), shown in @pierredelcourr (Pierre)'s reel "10 website effects that don't feel like AI slop" (video inspo @niki.aroca) (2026-12-06, around 0:48): https://www.instagram.com/reel/DgnR4v4IO-t/
-- [Active Theory](https://activetheory.net/) (likely: the work shown is theirs and the menu matches, but I couldn't confirm this is their current site), shown in @bendoescareer's reel "All websites are in my bio :)" ("EPIC website effects": action spiral) (2026-12-09, around 0:01): https://www.instagram.com/p/Dgt1cI2tKok/
+- [Active Theory](https://activetheory.net/) (likely: the work shown is theirs and the menu matches, but I couldn't confirm this is their current site), shown in @bendoescareer's reel "EPIC website effects" (as "action spiral") (2026-12-09, around 0:01): https://www.instagram.com/p/Dgt1cI2tKok/

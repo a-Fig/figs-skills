@@ -31,4 +31,4 @@ The best part, which the reel doesn't say out loud: each material is picked from
 
 ## Seen
 
-- Four posters (iris, astronaut, Madonna, pine trees), shown in @charles.unemployed (Charles Liu)'s reel "which one would you put on your wall?" (2026-12-07, around 0:03-0:21): https://www.instagram.com/p/DgqLCtXhimk/
+- Four posters (iris, astronaut, Madonna, pine trees), shown in @charles.unemployed (Charles Liu)'s reel "Four posters pairing a subject with a surprising material" (2026-12-07, around 0:03-0:21): https://www.instagram.com/reel/DgqLCtXhimk/

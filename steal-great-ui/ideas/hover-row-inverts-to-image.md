@@ -21,4 +21,4 @@ A white list of hiring steps; hovering a row turns it solid black with white tex
 
 ## Seen
 
-- [United Carriers](https://unitedcarriers.com/careers), shown in @kopp (Kopp, web designer)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:41): https://www.instagram.com/p/DgdsqAfKSs0/
+- [United Carriers](https://unitedcarriers.com/careers), shown in @kopp (Kopp)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:41): https://www.instagram.com/p/DgdsqAfKSs0/

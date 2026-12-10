@@ -21,4 +21,4 @@ Screens presented on devices that turn, float and slide in, like a product launc
 
 ## Seen
 
-- [Arqe](https://arqe.ai), shown in @ellydoesdesign (Elly)'s reel "Gonna only use Christmas songs in all my videos for the rest of 2026 :)" (2026-12-08, around 0:18): https://www.instagram.com/p/DgqszTNOySb/
+- [Arqe](https://arqe.ai), shown in @ellydoesdesign (Elly)'s reel "Three website tools to give a try" (2026-12-08, around 0:18): https://www.instagram.com/p/DgqszTNOySb/

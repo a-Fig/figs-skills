@@ -22,4 +22,4 @@ Ask plain Claude for a logo and you get one design and no options. This skill ch
 
 ## Seen
 
-- [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill), shown in @alextsoi_ai (Alex Tsoi | AI with Alex)'s reel "comment \"LOGO\" for the link to the skill" (2026-12-08, around 0:14): https://www.instagram.com/p/DgsgDJgAc28/
+- [Logo Design Skill](https://github.com/kaankiziltug/logo-design-skill), shown in @alextsoi_ai (Alex Tsoi)'s reel "A logo from Claude is missing the rest of the brand kit" (2026-12-08, around 0:14): https://www.instagram.com/p/DgsgDJgAc28/

@@ -21,4 +21,4 @@ A free library of about 900 interface sounds (clicks, toggles, success, error, n
 
 ## Seen
 
-- [UI SFX](https://uisfx.com), shown in @hugomxnning (Hugo Manning)'s reel "Comment SITES and I'll send you the doc with every link" (2026-11-21, around 0:52): https://www.instagram.com/p/Df--4CtAgrf/
+- [UI SFX](https://uisfx.com), shown in @hugomxnning (Hugo Manning)'s reel "The best inspiration sites I've found in six months" (2026-11-21, around 0:52): https://www.instagram.com/p/Df--4CtAgrf/

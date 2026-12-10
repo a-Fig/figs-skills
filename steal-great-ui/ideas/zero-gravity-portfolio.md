@@ -21,4 +21,4 @@ A cut-out photo of the designer floats mid-air in the middle of a white page, wi
 
 ## Seen
 
-- 6GStudio portfolio (URL not found: 6gstudio.com is a parked domain), shown in @bendoescareer's reel "All websites are in my bio :)" ("EPIC website effects": zero gravity) (2026-12-09, around 0:15): https://www.instagram.com/p/Dgt1cI2tKok/
+- 6GStudio portfolio (URL not found: 6gstudio.com is a parked domain), shown in @bendoescareer's reel "EPIC website effects" (as "zero gravity") (2026-12-09, around 0:15): https://www.instagram.com/p/Dgt1cI2tKok/

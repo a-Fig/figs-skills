@@ -21,4 +21,4 @@ A real calligraphy brush sweeps across a sheet of rice paper and leaves a wet bl
 
 ## Seen
 
-- Bokudō demo page (built for the reel, no live URL), shown in @charles.unemployed (Charles Liu)'s reel "the scroll one took me way too long" (2026-12-06, around 0:05): https://www.instagram.com/p/DgnSFKdxbBO/
+- Bokudō demo page (built for the reel, no live URL), shown in @charles.unemployed (Charles Liu)'s reel "Make your page feel like a real object" (2026-12-06, around 0:05): https://www.instagram.com/p/DgnSFKdxbBO/

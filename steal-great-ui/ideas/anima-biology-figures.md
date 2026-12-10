@@ -21,4 +21,4 @@ An interactive figure of what happens inside a neuron when dopamine signalling c
 
 ## Seen
 
-- [Anima](https://github.com/Garinmckayl/anima), shown in @artem.novitckii (artem novitckii)'s reel "Comment “ANIMATE” and I’ll send you all 7 skills + the install steps for each" (2026-12-08, around 0:48, the creator's favourite): https://www.instagram.com/p/DgswaiZB3As/
+- [Anima](https://github.com/Garinmckayl/anima), shown in @artem.novitckii (Artem Novitckii)'s reel "7 niche Claude skills that turn one sentence into a 3D animation" (2026-12-08, around 0:48, the creator's favourite): https://www.instagram.com/p/DgswaiZB3As/

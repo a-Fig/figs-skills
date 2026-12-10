@@ -21,4 +21,4 @@ A dark "Book a demo" button with a lime square holding a small dotted arrow; on 
 
 ## Seen
 
-- [Antimetal](https://antimetal.com/), shown in @kopp (Kopp, web designer)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:09): https://www.instagram.com/p/Dgi0rGOIn31/
+- [Antimetal](https://antimetal.com/), shown in @kopp (Kopp)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:09): https://www.instagram.com/p/Dgi0rGOIn31/

@@ -21,4 +21,4 @@ added: 2026-12-09
 
 ## Seen
 
-- [OH Architecture](https://www.oharchitecture.com.au/), shown in @kopp (Kopp, web designer)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:27): https://www.instagram.com/p/DgdsqAfKSs0/
+- [OH Architecture](https://www.oharchitecture.com.au/), shown in @kopp (Kopp)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:27): https://www.instagram.com/p/DgdsqAfKSs0/

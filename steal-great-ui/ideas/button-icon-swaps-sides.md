@@ -27,6 +27,6 @@ The button's icon leaves one end and a new one arrives at the other, pushing the
 
 ## Seen
 
-- Zachwyt (site not found: the frames show a Polish voucher page, "dowolną kwotę do wykorzystania w salonie"; zachwyt.com is a Polish clothing brand that may or may not be it), shown in @kopp (Kopp, web designer)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:11): https://www.instagram.com/p/Dgi0rGOIn31/
+- Zachwyt (site not found: the frames show a Polish voucher page, "dowolną kwotę do wykorzystania w salonie"; zachwyt.com is a Polish clothing brand that may or may not be it), shown in @kopp (Kopp)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:11): https://www.instagram.com/p/Dgi0rGOIn31/
 - [details.so Vault](https://www.details.so/vault) (paid snippet library, $19/month), same reel (around 0:12): https://www.instagram.com/p/Dgi0rGOIn31/
 - [Onlook](https://onlook.cam/) (a Mac menu bar app for Ring cameras, not the Onlook design tool), same reel (around 0:22): https://www.instagram.com/p/Dgi0rGOIn31/

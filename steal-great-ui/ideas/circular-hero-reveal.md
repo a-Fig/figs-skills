@@ -21,5 +21,5 @@ A quick circular iris reveal, a subtle text animation and a great font. That's t
 
 ## Seen
 
-- [United Carriers](https://unitedcarriers.com/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:43): https://www.instagram.com/reel/DggLclwKmJR/
-- [United Carriers](https://unitedcarriers.com/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:57; a second post of the same seven sites, captioned "If your AI keeps giving you the same hero section"): https://www.instagram.com/p/DggL9gwqxbW/
+- [United Carriers](https://unitedcarriers.com/), shown in @kopp (Kopp)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:43): https://www.instagram.com/reel/DggLclwKmJR/
+- [United Carriers](https://unitedcarriers.com/), shown in @kopp (Kopp)'s reel "If your AI keeps giving you the same hero section" (2026-12-03, around 0:57; a second post of the same seven sites): https://www.instagram.com/p/DggL9gwqxbW/

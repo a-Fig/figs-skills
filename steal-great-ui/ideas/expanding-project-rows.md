@@ -21,4 +21,4 @@ On a black "all projects" page, each project starts as a thin strip of image and
 
 ## Seen
 
-- [DHK Architects](https://www.dhk.co.za/), shown in @kopp (Kopp, web designer)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:33): https://www.instagram.com/p/DgdsqAfKSs0/
+- [DHK Architects](https://www.dhk.co.za/), shown in @kopp (Kopp)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:33): https://www.instagram.com/p/DgdsqAfKSs0/

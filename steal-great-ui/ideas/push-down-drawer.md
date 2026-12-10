@@ -21,4 +21,4 @@ The whole website slides down and the links are revealed underneath it.
 
 ## Seen
 
-- [CoMinVi ("Your trusted partner in underground mining")](https://www.cominvi.com.mx/), shown in @kopp (Kopp, web designer)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 1:07): https://www.instagram.com/reel/DgbTe9aIbU8/
+- [CoMinVi ("Your trusted partner in underground mining")](https://www.cominvi.com.mx/), shown in @kopp (Kopp)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 1:07): https://www.instagram.com/reel/DgbTe9aIbU8/

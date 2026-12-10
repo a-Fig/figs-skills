@@ -21,4 +21,4 @@ A free charting library that covers almost any chart, including the showy ones: 
 
 ## Seen
 
-- [Apache ECharts](https://echarts.apache.org), shown in @bendoescareer's reel "Five websites every vibe coder should know :)" (2026-11-25, around 0:20): https://www.instagram.com/p/DgKmsp3xCkv/
+- [Apache ECharts](https://echarts.apache.org), shown in @bendoescareer's reel "Five websites every vibe coder should know" (2026-11-25, around 0:20): https://www.instagram.com/p/DgKmsp3xCkv/

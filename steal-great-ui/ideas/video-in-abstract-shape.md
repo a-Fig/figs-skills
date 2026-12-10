@@ -21,5 +21,5 @@ A plain layout, but the video plays inside a soft abstract shape instead of a re
 
 ## Seen
 
-- [Orchid](https://orchid.ai/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:28): https://www.instagram.com/reel/DggLclwKmJR/
-- [Orchid](https://orchid.ai/), shown in @kopp (Kopp, web designer)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:52; a second post of the same seven sites, captioned "If your AI keeps giving you the same hero section"): https://www.instagram.com/p/DggL9gwqxbW/
+- [Orchid](https://orchid.ai/), shown in @kopp (Kopp)'s reel "7 hero sections that don't feel like AI slop" (2026-12-03, around 0:28): https://www.instagram.com/reel/DggLclwKmJR/
+- [Orchid](https://orchid.ai/), shown in @kopp (Kopp)'s reel "If your AI keeps giving you the same hero section" (2026-12-03, around 0:52; a second post of the same seven sites): https://www.instagram.com/p/DggL9gwqxbW/

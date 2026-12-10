@@ -21,4 +21,4 @@ A white "Explore more" pill with a small ↗ arrow fused to its end; on hover th
 
 ## Seen
 
-- [details.so Vault](https://www.details.so/vault) (a paid snippet library, $19/month; the button isn't named on the public page), shown in @kopp (Kopp, web designer)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:06): https://www.instagram.com/p/Dgi0rGOIn31/
+- [details.so Vault](https://www.details.so/vault) (a paid snippet library, $19/month; the button isn't named on the public page), shown in @kopp (Kopp)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:06): https://www.instagram.com/p/Dgi0rGOIn31/

@@ -21,4 +21,4 @@ Not a visual idea: a content one. Supabase is the backend ChatGPT recommends mos
 
 ## Seen
 
-- [Supabase](https://supabase.com/alternatives/supabase-vs-firebase), described in @keith.s.uy (Keith Uy | Claude Code & AI)'s reel "Supabase comes up almost every time you ask ChatGPT what backend to use" (2026-12-09, around 0:00): https://www.instagram.com/p/DguA0CJTWhl/
+- [Supabase](https://supabase.com/alternatives/supabase-vs-firebase), described in @keith.s.uy (Keith Uy)'s reel "Supabase comes up almost every time you ask ChatGPT what backend to use" (2026-12-09, around 0:00): https://www.instagram.com/p/DguA0CJTWhl/

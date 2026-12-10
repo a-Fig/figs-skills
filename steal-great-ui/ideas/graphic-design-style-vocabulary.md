@@ -43,5 +43,5 @@ A second reel adds three newer styles, each with the vague words people use inst
 
 ## Seen
 
-- Seven styles, three posters each, shown in @niki.aroca (Niki Aroca)'s reel "Comment STYLE and I'll send you all the prompts I used to generate these images." (posted 2026-11-23, around 0:00-0:07): https://www.instagram.com/reel/DgGIARQI_mT/
-- Three more (inflatable type, botanical cyanotype, op art), with the vague names to avoid, shown in @niki.aroca (Niki Aroca)'s reel "Save these for next time!" (2026-12-08, around 0:00-0:19). The exact prompts are behind "comment STYLE" and weren't found: https://www.instagram.com/p/Dgsr5lJhstl/
+- Seven styles, three posters each, shown in @niki.aroca (Niki Aroca)'s reel "Seven graphic design styles, three posters each" (posted 2026-11-23, around 0:00-0:07): https://www.instagram.com/reel/DgGIARQI_mT/
+- Three more (inflatable type, botanical cyanotype, op art), with the vague names to avoid, shown in @niki.aroca (Niki Aroca)'s reel "Three poster styles and their real names" (2026-12-08, around 0:00-0:19). The exact prompts are behind "comment STYLE" and weren't found: https://www.instagram.com/reel/Dgsr5lJhstl/

@@ -31,4 +31,4 @@ On the page ("Big Fruit. Bigger Splash.", a made-up soda called Splash) the main
 
 ## Seen
 
-- A drinks landing page built from one teal, shown in @niki.aroca (Niki Aroca)'s reel "Golden color ratio. Save for next time" (2026-12-09, around 0:04-0:25): https://www.instagram.com/p/DgutYzAoixH/
+- A drinks landing page built from one teal, shown in @niki.aroca (Niki Aroca)'s reel "Golden color ratio" (2026-12-09, around 0:04-0:25): https://www.instagram.com/p/DgutYzAoixH/

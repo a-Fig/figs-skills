@@ -27,4 +27,4 @@ Two hiring designers review Mayank Kinger's portfolio live and say they'd call h
 
 ## Seen
 
-- [Mayank Kinger](https://www.kingermayank.com/), reviewed in @itsdesignertom (Tommy Geoco)'s reel "You asked us to review your portfolios, so we dig into a couple each live stream" (2026-11-10, around 0:00, tabs around 0:41): https://www.instagram.com/p/DfkaW_qSQi-/
+- [Mayank Kinger](https://www.kingermayank.com/), reviewed in @itsdesignertom (Tommy Geoco)'s reel "A portfolio that would get a callback" (2026-11-10, around 0:00, tabs around 0:41): https://www.instagram.com/p/DfkaW_qSQi-/

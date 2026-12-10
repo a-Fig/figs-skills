@@ -21,4 +21,4 @@ Ask the agent for a diagram ("how checkout works") and get a clean, editorial di
 
 ## Seen
 
-- [SeeCode](https://github.com/Aryanutkarsh/SeeCode), shown in @artem.novitckii (artem novitckii)'s reel "Comment “ANIMATE” and I’ll send you all 7 skills + the install steps for each" (2026-12-08, around 0:40): https://www.instagram.com/p/DgswaiZB3As/
+- [SeeCode](https://github.com/Aryanutkarsh/SeeCode), shown in @artem.novitckii (Artem Novitckii)'s reel "7 niche Claude skills that turn one sentence into a 3D animation" (2026-12-08, around 0:40): https://www.instagram.com/p/DgswaiZB3As/

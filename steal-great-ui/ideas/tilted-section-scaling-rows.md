@@ -21,4 +21,4 @@ A white list section comes up over a pink hero at a tilt, straightens out, and i
 
 ## Seen
 
-- [Grail](https://grail-app.com/) (an iOS app that turns real-world quests into RPG stats; site by denormalized), shown in @kopp (Kopp, web designer)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:13): https://www.instagram.com/p/DgdsqAfKSs0/
+- [Grail](https://grail-app.com/) (an iOS app that turns real-world quests into RPG stats; site by denormalized), shown in @kopp (Kopp)'s reel "10 services sections that don't feel like AI slop" (2026-12-02, around 0:13): https://www.instagram.com/p/DgdsqAfKSs0/

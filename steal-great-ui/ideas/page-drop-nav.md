@@ -21,4 +21,4 @@ The current page drops down and the other pages appear above it as tall panels y
 
 ## Seen
 
-- Realevate (URL not found yet), shown in @kopp (Kopp, web designer)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:58): https://www.instagram.com/reel/DgbTe9aIbU8/
+- Realevate (URL not found yet), shown in @kopp (Kopp)'s reel "10 navigations that don't feel like AI slop" (2026-12-02, around 0:58): https://www.instagram.com/reel/DgbTe9aIbU8/

@@ -21,4 +21,4 @@ A free gallery of the tiny touches that make products feel loved: Vercel's logo 
 
 ## Seen
 
-- [Design Spells](https://designspells.com), shown in @ellydoesdesign (Elly)'s reel "Gonna only use Christmas songs in all my videos for the rest of 2026 :)" (2026-12-08, around 0:05): https://www.instagram.com/p/DgqszTNOySb/
+- [Design Spells](https://designspells.com), shown in @ellydoesdesign (Elly)'s reel "Three website tools to give a try" (2026-12-08, around 0:05): https://www.instagram.com/p/DgqszTNOySb/

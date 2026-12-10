@@ -61,4 +61,4 @@ One creator's six-month shortlist of design resource sites, grouped by job (comp
 
 ## Seen
 
-- Shown in @hugomxnning (Hugo Manning)'s reel "Comment SITES and I'll send you the doc with every link" (2026-11-21, around 0:10 to 0:57): https://www.instagram.com/p/Df--4CtAgrf/
+- Shown in @hugomxnning (Hugo Manning)'s reel "The best inspiration sites I've found in six months" (2026-11-21, around 0:10 to 0:57): https://www.instagram.com/p/Df--4CtAgrf/

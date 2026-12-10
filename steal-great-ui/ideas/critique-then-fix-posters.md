@@ -37,5 +37,5 @@ Look at a finished graphic, name what's wrong in a few words ("looks flat", "tit
 
 ## Seen
 
-- Six poster fixes (Chilling, Ритм, Hold, Nike 360, Design, opia), shown in @niki.aroca (Niki Aroca)'s reel about a live design workshop, "Comment biz if you wanna be part of it" (posted 2026-11-28, around 0:01): https://www.instagram.com/reel/DgS1_oaIKud/
-- Six more fixes (Negroni, Bloom can, Tangerines, Liquid Summer, Peak, FOMO) with the prompts on screen, shown in @niki.aroca (Niki Aroca)'s reel "Comment DESIGN and I'll send you all the prompts to do this" (posted 2026-11-28, around 0:00): https://www.instagram.com/reel/DgSwV6cI55u/
+- Six poster fixes (Chilling, Ритм, Hold, Nike 360, Design, opia), shown in @niki.aroca (Niki Aroca)'s reel "Six posters, each fixed by naming one flaw" (posted 2026-11-28, around 0:01): https://www.instagram.com/reel/DgS1_oaIKud/
+- Six more fixes (Negroni, Bloom can, Tangerines, Liquid Summer, Peak, FOMO) with the prompts on screen, shown in @niki.aroca (Niki Aroca)'s reel "Six more posters fixed one flaw at a time" (posted 2026-11-28, around 0:00): https://www.instagram.com/reel/DgSwV6cI55u/

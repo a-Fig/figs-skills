@@ -21,5 +21,5 @@ A library of small interactive React blocks and UI sounds that you browse by ges
 
 ## Seen
 
-- [Bencho](https://bencho.dev), shown in @pierredelcourr (Pierre)'s reel "Save these components for your next project." (2026-12-04, around 0:03): https://www.instagram.com/p/Dghu02nIVbv/
-- [Bencho](https://bencho.dev) (sounds), shown in @hugomxnning (Hugo Manning)'s reel "Comment SITES and I'll send you the doc with every link" (2026-11-21, around 0:57): https://www.instagram.com/p/Df--4CtAgrf/
+- [Bencho](https://bencho.dev), shown in @pierredelcourr (Pierre)'s reel "The most underrated component library" (2026-12-04, around 0:03): https://www.instagram.com/p/Dghu02nIVbv/
+- [Bencho](https://bencho.dev) (sounds), shown in @hugomxnning (Hugo Manning)'s reel "The best inspiration sites I've found in six months" (2026-11-21, around 0:57): https://www.instagram.com/p/Df--4CtAgrf/

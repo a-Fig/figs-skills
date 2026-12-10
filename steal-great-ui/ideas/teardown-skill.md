@@ -21,4 +21,4 @@ A free Claude Code skill that turns "how does a mechanical watch work?" into a 3
 
 ## Seen
 
-- [Teardown](https://github.com/elvarofficial/teardown), shown in @artem.novitckii (artem novitckii)'s reel "Comment “ANIMATE” and I’ll send you all 7 skills + the install steps for each" (2026-12-08, around 0:06): https://www.instagram.com/p/DgswaiZB3As/
+- [Teardown](https://github.com/elvarofficial/teardown), shown in @artem.novitckii (Artem Novitckii)'s reel "7 niche Claude skills that turn one sentence into a 3D animation" (2026-12-08, around 0:06): https://www.instagram.com/p/DgswaiZB3As/

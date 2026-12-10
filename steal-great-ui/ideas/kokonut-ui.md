@@ -21,4 +21,4 @@ Open-source React components with small physical metaphors: a "Cancel Pro plan" 
 
 ## Seen
 
-- [Kokonut UI](https://kokonutui.com), shown in @bendoescareer's reel "Five websites every vibe coder should know :)" (2026-11-25, around 0:16): https://www.instagram.com/p/DgKmsp3xCkv/
+- [Kokonut UI](https://kokonutui.com), shown in @bendoescareer's reel "Five websites every vibe coder should know" (2026-11-25, around 0:16): https://www.instagram.com/p/DgKmsp3xCkv/

@@ -21,4 +21,4 @@ An outlined "LEARN MORE →" button in a monospace font; on hover it fills black
 
 ## Seen
 
-- [HeronAI](https://www.heronai.com/) (site loads; the button wasn't checked live, the page renders with JavaScript), shown in @kopp (Kopp, web designer)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:14): https://www.instagram.com/p/Dgi0rGOIn31/
+- [HeronAI](https://www.heronai.com/) (site loads; the button wasn't checked live, the page renders with JavaScript), shown in @kopp (Kopp)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:14): https://www.instagram.com/p/Dgi0rGOIn31/

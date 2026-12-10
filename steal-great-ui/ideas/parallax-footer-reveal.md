@@ -21,4 +21,4 @@ A lorry with a bright lime AUAR container drives across the last section, and th
 
 ## Seen
 
-- [AUAR](https://auar.io/), shown in @kopp (Kopp, web designer)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:32): https://www.instagram.com/p/DgtEFA2ItQ-/
+- [AUAR](https://auar.io/), shown in @kopp (Kopp)'s reel "7 footers that don't feel like AI slop" (2026-12-08, around 0:32): https://www.instagram.com/p/DgtEFA2ItQ-/

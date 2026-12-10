@@ -21,4 +21,4 @@ A white "Book a demo | →" button framed by four small orange corner marks; on 
 
 ## Seen
 
-- Pools (site not found: the frames show "...investing OS for institutional VC and PE" over a copper grid; pools.xyz, pools.so and usepools.com are other companies), shown in @kopp (Kopp, web designer)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:18): https://www.instagram.com/p/Dgi0rGOIn31/
+- Pools (site not found: the frames show "...investing OS for institutional VC and PE" over a copper grid; pools.xyz, pools.so and usepools.com are other companies), shown in @kopp (Kopp)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:18): https://www.instagram.com/p/Dgi0rGOIn31/

@@ -21,4 +21,4 @@ A robot dog stands in a dark 3D scene; the camera swings to an isometric view, a
 
 ## Seen
 
-- [Mecha Corporation](https://www.mechacorp.ai/), shown in @bendoescareer's reel "All websites are in my bio :)" ("EPIC website effects": 3D environment) (2026-12-09, around 0:18): https://www.instagram.com/p/Dgt1cI2tKok/
+- [Mecha Corporation](https://www.mechacorp.ai/), shown in @bendoescareer's reel "EPIC website effects" (as "3D environment") (2026-12-09, around 0:18): https://www.instagram.com/p/Dgt1cI2tKok/

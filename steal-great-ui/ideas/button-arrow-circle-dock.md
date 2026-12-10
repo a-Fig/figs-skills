@@ -25,5 +25,5 @@ A round arrow button that belongs to the pill next to it: in one version it grow
 
 ## Seen
 
-- [details.so Vault](https://www.details.so/vault) (paid snippet library, $19/month), shown in @kopp (Kopp, web designer)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:16): https://www.instagram.com/p/Dgi0rGOIn31/
+- [details.so Vault](https://www.details.so/vault) (paid snippet library, $19/month), shown in @kopp (Kopp)'s reel "11 buttons that don't feel like AI slop" (2026-12-04, around 0:16): https://www.instagram.com/p/Dgi0rGOIn31/
 - [Delta Cafés](https://deltacafes.com/), same reel (around 0:19): https://www.instagram.com/p/Dgi0rGOIn31/
