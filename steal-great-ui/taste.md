@@ -76,3 +76,14 @@ After eight QR lock-screen wallpapers built with code (flock, guilloché, reeded
 - They wanted the brand mark but no words: no wordmark, captions or plate labels. The type-led posters of the round before are not what "art" meant here.
 - What they told Sol directly: "the blue one is dope", then asked for more that use the brand colours, "or at least FEEL like the brand. Exact color is less important than feel", pointing at the Murmur site hero. For the garden they sent a screenshot and asked for "something like this but better", then had the mark carved into the rock rather than set on it as a cobalt piece.
 - So: brand feel (cobalt, cream, butter, as in the hero) over exact hex values. And the mark works best when it belongs to the material (carved into stone) rather than sitting on top as a separate object.
+
+## 2026-12-12, Murmur home page on a phone: nine ideas behind switches
+
+A working prototype of the real home page with nine phone ideas, each a switch (a-Fig/afig-portfolio#171), tried by the user on their own phone. They left five on, and asked for a PR of exactly that (a-Fig/murmur#1596). They gave no reasons, so the readings below are Claude's.
+
+- Kept: the [bottom bar that grows into the menu](ideas/bottom-bar-morph.md) (over the top-pill variant), Security as plain rows that open on a tap, the tools as swipe cards, the ghosts' eyes following a touch, and a baseline pass (tap targets, text floor, pressed states).
+- Turned off: a "send setup to my laptop" share button, the `mur ui` clips as a swipe row (shown only as cropped desktop clips), Setup reordered for a phone, the [hero that shrinks](ideas/shrinking-hero.md) on scroll, and Security as [stacking sheets](ideas/stacking-process-rows.md).
+- Stacking sheets lost to plain rows here, though they won for the comparison pages' verdicts (2026-12-10). Like the FAQ (2026-12-08): for a list of facts, the familiar structure with a slide-open wins. Claude's reading.
+- Both ideas that changed what the page says or asks of the visitor (the share button, Setup's order) were turned off; what stayed changes how the same content is reached. Claude's reading, from one session.
+- Switches on the real page, on their phone, got a decision in minutes. The idea board with sketches before it got "build me an artifact so I can see". Start from something they can touch.
+- claude.ai artifacts would not open on their iPhone (the viewer wanted iOS 26.2 or later, 2026-12-12). A Cloudflare Pages preview from a draft PR on afig-portfolio did.
