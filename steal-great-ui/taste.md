@@ -87,3 +87,9 @@ A working prototype of the real home page with nine phone ideas, each a switch (
 - Both ideas that changed what the page says or asks of the visitor (the share button, Setup's order) were turned off; what stayed changes how the same content is reached. Claude's reading, from one session.
 - Switches on the real page, on their phone, got a decision in minutes. The idea board with sketches before it got "build me an artifact so I can see". Start from something they can touch.
 - claude.ai artifacts would not open on their iPhone (the viewer wanted iOS 26.2 or later, 2026-12-12). A Cloudflare Pages preview from a draft PR on afig-portfolio did.
+
+Later the same day, on the built page (merged as a-Fig/murmur#1596):
+
+- The tool cards as first built (chip, title, sentence on a plain box) drew "make the cards for agent tools better tho". Each card then got a dark panel showing its tool at work, drawn with the ghosts and messages from the page's own clips. The reply was "it's really good". A swipe card needs something to look at; the same text in a box was not enough.
+- They missed the send button the bar had in the prototype while the share idea was on ("i liked when the setup button on the pill was a send button"), though they had turned that idea off. Once it was back and shared the setup prompt, they doubted it: "I don't think that's what the user would want to share". It now shares the site link. So the earlier reading that they turn off ideas which ask something new of the visitor was too broad: they liked the action and disliked what it sent. Claude's reading.
+- Asked what the button should share, they dismissed a four-option question and said "idk, think". Given one choice with its reasons, they agreed in one message. For a call like this they wanted a decision made and argued, not a menu.
