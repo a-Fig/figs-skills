@@ -74,3 +74,5 @@ After eight QR lock-screen wallpapers built with code (flock, guilloché, reeded
 
 - For phone art, rich photographic material wins: lacquer, stone, silk, glaze, feathers, with the real mark and QR kept small and exact on top. Generated material plus a vector overlay beat simulated scenes this round.
 - They wanted the brand mark but no words: no wordmark, captions or plate labels. The type-led posters of the round before are not what "art" meant here.
+- What they told Sol directly: "the blue one is dope", then asked for more that use the brand colours, "or at least FEEL like the brand. Exact color is less important than feel", pointing at the Murmur site hero. For the garden they sent a screenshot and asked for "something like this but better", then had the mark carved into the rock rather than set on it as a cobalt piece.
+- So: brand feel (cobalt, cream, butter, as in the hero) over exact hex values. And the mark works best when it belongs to the material (carved into stone) rather than sitting on top as a separate object.
