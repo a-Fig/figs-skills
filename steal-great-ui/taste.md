@@ -67,3 +67,10 @@ Nine cards for the question and comparison pages (a-Fig/murmur #1591): six from 
 
 - On content pages they want structure that helps you find and decide (narrow the list, give the verdict its moment), and the answer left plain. The concepts that dressed the content up as the product working lost, even though the agent-themed ideas won on the home page (2026-12-08).
 - This is the second time in a row Claude's leans missed (after the redesign lab). Put the options side by side without arguing for a favourite, and let the user's picks lead.
+
+## 2026-12-12, Murmur QR wallpapers: art, no words
+
+After eight QR lock-screen wallpapers built with code (flock, guilloché, reeded glass, chrome, foil, plaster, cyanotype), the user asked for "art, with no words but with the murmur logo". Claude made three more in Blender and numpy (a raked zen garden, a cobalt glass mark, marbled endpaper). Sol made three with Codex's image generation: urushi lacquer, honey calcite and a starling wing. The user's reaction to Sol's set: "They are sick". They then had Sol make more directly, riffing on the site hero (cobalt silk with a butter seam, cobalt caustics, porcelain glaze) and on Claude's garden.
+
+- For phone art, rich photographic material wins: lacquer, stone, silk, glaze, feathers, with the real mark and QR kept small and exact on top. Generated material plus a vector overlay beat simulated scenes this round.
+- They wanted the brand mark but no words: no wordmark, captions or plate labels. The type-led posters of the round before are not what "art" meant here.
