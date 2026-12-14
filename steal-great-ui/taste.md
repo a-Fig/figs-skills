@@ -83,4 +83,5 @@ Six variants went up as preview links (a-Fig/murmur #1605). Three were Claude's 
 
 - The first time a whole round from this file lost, including two ideas the user had picked before (exploded view, stacking sheets). An idea they liked once doesn't carry over to a new part of the page by itself.
 - All six kept the existing film and diagram and dressed up what was around them: steps, labels, cards. That may be the thing that failed, but the user didn't say why, so this is a guess.
+- Asked why, the user picked two reasons: too much text, and they look like a template (cards, steps, grids). So the extra labels, step lists and paragraphs were the problem, and cards and grids read as generic even when they're well made.
 - Next time a round misses like this, show an idea board of references before building anything.
