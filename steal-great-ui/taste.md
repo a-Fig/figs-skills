@@ -93,3 +93,6 @@ Six variants went up as preview links (a-Fig/murmur #1605). Three were Claude's 
 - Called a headline like "16 releases in 6 weeks" cringe. A boast spelled out as a headline loses; let the chart show the cadence without saying it.
 - Asked for the kept pieces to merge into one section that tells one clear story (people use it, everything is encrypted, it's safe) without overwhelming. Separate widgets weren't the goal; a single narrative was. A cumulative up-and-to-the-right line of records since day one was his own addition.
 - Based on one round and one owner's reactions.
+- Round two (four combined takes): 13 (one shared timeline) and 14 (three beats in one band) told the clearest story, but "these don't wow me". He liked what 15 tried (the live mesh turning into the pile of records) but not how it did it.
+- Units must be plain and labelled: "59 installs", not "59 machines". He reads a page as a visitor; any number whose unit makes you think is unclear. Records, refs and "decrypted" probably need the same treatment.
+- Clear isn't enough on a home page; it also has to impress. The next step is an idea board of references for the wow, before building.
