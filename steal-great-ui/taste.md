@@ -96,3 +96,10 @@ Six variants went up as preview links (a-Fig/murmur #1605). Three were Claude's 
 - Round two (four combined takes): 13 (one shared timeline) and 14 (three beats in one band) told the clearest story, but "these don't wow me". He liked what 15 tried (the live mesh turning into the pile of records) but not how it did it.
 - Units must be plain and labelled: "59 installs", not "59 machines". He reads a page as a visitor; any number whose unit makes you think is unclear. Records, refs and "decrypted" probably need the same treatment.
 - Clear isn't enough on a home page; it also has to impress. The next step is an idea board of references for the wow, before building.
+
+## 2026-12-14, afig.dev redesign round 3: three full homepages
+
+After saying he now likes the Murmur site far more than his portfolio, the user asked for a portfolio at least as polished. Three complete homepages were built (in `afig-portfolio`, PR #172, `assets/redesign-v3/`): A "Signal" (black, powder blue, poppy red, Inter Tight; Swiss grid; "I build what AI agents are missing" as six chapters; the wordmark assembles and labelled agent cursors finish the hero), B "Fig" (Murmur's grammar around his fig mascot: ribbed wordmark, throwable project tiles, fig purple and leaf green), C "Night build" (lab 15 grown into a site: night Bay, cursors, project helix).
+
+- Watching them being built, he called Signal "looking dope". He liked Night build too but "hated the font" (Instrument Serif display). The fix he asked for was to learn from Signal's typography while keeping Night build's own vibe.
+- Signal's type is tight, heavy grotesk display (Inter Tight, very large, tight tracking) with a red period on every heading. One data point, but it fits his earlier pick of Swiss Signal (2026-11-14): bold grotesk type beats an elegant serif for him.
