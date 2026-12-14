@@ -76,3 +76,11 @@ After eight QR lock-screen wallpapers built with code (flock, guilloché, reeded
 - They wanted the brand mark but no words: no wordmark, captions or plate labels. The type-led posters of the round before are not what "art" meant here.
 - What they told Sol directly: "the blue one is dope", then asked for more that use the brand colours, "or at least FEEL like the brand. Exact color is less important than feel", pointing at the Murmur site hero. For the garden they sent a screenshot and asked for "something like this but better", then had the mark carved into the rock rather than set on it as a cobalt piece.
 - So: brand feel (cobalt, cream, butter, as in the hero) over exact hex values. And the mark works best when it belongs to the material (carved into stone) rather than sitting on top as a separate object.
+
+## 2026-12-14, Murmur home page: How it works and Security & architecture
+
+Six variants went up as preview links (a-Fig/murmur #1605). Three were Claude's own: steps under the film that light up as it plays, with the security points as icon cards; a numbered step rail beside the film, with the points rewritten as questions; three big numbers under the film, with numbered pins on the route diagram. Three came from this file: an [exploded view](ideas/exploded-view.md) of one message into the layers it passes through, [stacking sheets](ideas/stacking-process-rows.md) for the film's steps, and a message shown stopped, stored encrypted and decoding in the other agent's conversation. The user's verdict on all six: "suck", with no favourite.
+
+- The first time a whole round from this file lost, including two ideas the user had picked before (exploded view, stacking sheets). An idea they liked once doesn't carry over to a new part of the page by itself.
+- All six kept the existing film and diagram and dressed up what was around them: steps, labels, cards. That may be the thing that failed, but the user didn't say why, so this is a guess.
+- Next time a round misses like this, show an idea board of references before building anything.
