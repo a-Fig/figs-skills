@@ -85,3 +85,11 @@ Six variants went up as preview links (a-Fig/murmur #1605). Three were Claude's 
 - All six kept the existing film and diagram and dressed up what was around them: steps, labels, cards. That may be the thing that failed, but the user didn't say why, so this is a guess.
 - Asked why, the user picked two reasons: too much text, and they look like a template (cards, steps, grids). So the extra labels, step lists and paragraphs were the problem, and cards and grids read as generic even when they're well made.
 - Next time a round misses like this, show an idea board of references before building anything.
+
+## 2026-12-14, Murmur home page: usage numbers that earn trust
+
+- Twelve ways of showing the private census on the home page (odometer, pulse line, rollout curve, release log, terminal receipt, heatmap, live mesh, footnoted numbers, ciphertext stream, counts in Works with, "Murmur builds Murmur" ticks, footer status line).
+- Kept: downloads per release (the rollout curve, and every past release's count side by side), the ciphertext stream under "11,107 records · 0 decrypted", the per-day tick graph on its own, and the live mesh of repos with messages moving between machines.
+- Called a headline like "16 releases in 6 weeks" cringe. A boast spelled out as a headline loses; let the chart show the cadence without saying it.
+- Asked for the kept pieces to merge into one section that tells one clear story (people use it, everything is encrypted, it's safe) without overwhelming. Separate widgets weren't the goal; a single narrative was. A cumulative up-and-to-the-right line of records since day one was his own addition.
+- Based on one round and one owner's reactions.
